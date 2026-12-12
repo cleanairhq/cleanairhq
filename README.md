@@ -330,6 +330,7 @@ read the [VR warning](#vr-very-early-pending-beta-test) before you switch it on.
 **0.41: your camera, live.** The Webcam piece puts your camera on the Pit Wall, over the game and
 in the broadcast window. Read your webcam directly, or show OBS's Windowed Projector so OBS keeps
 the camera. Fill or fit, zoom, mirror, rounded or a circle, and it pauses whenever nobody can see it.
+In 0.41.1, Stream chat's Twitch channel, YouTube channel and key moved into the piece's own settings.
 
 **0.40: the race engineer knows the track.** Corners called by name on 25 iRacing circuits,
 qualifying calls after every timed lap, a race debrief, pit strategy, and tyres and damage by
