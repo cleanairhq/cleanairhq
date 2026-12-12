@@ -13,8 +13,8 @@ support buys the time to build it sooner.
 - **Track guides on more circuits.** Your race engineer calls each corner by name on 25 iRacing
   circuits. More tracks come next.
 - **Out of early testing.** Le Mans Ultimate, Assetto Corsa EVO, Assetto Corsa Rally and
-  Wreckfest 2, the race engineer and spotter, Career, Broadcast and the newest widgets, each
-  tried in real races and finished.
+  Wreckfest 2, the race engineer and spotter, Career, Broadcast, VR and the newest widgets,
+  each tried in real races (and real headsets) and finished.
 - **Code signing**, so Windows stops warning when you install.
 
 **Controls and streaming**
@@ -54,4 +54,3 @@ support buys the time to build it sooner.
 - **Layouts to share.** Download other people's layouts and themes from inside the app.
 - **Team Pit Wall online.** Your team watching the car from anywhere.
 - **SimHub link.** Clean Air's fuel, gaps and strategy for your dash and LEDs.
-- **VR.** Widgets in the headset.
