@@ -27,7 +27,7 @@ subscription, and running several overlays cost frames. So it's one app, and all
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **46 widgets, nothing locked.** 25 widgets, plus 21 new ones in early testing. No paid tier, no account, no ads.
+- **47 widgets, nothing locked.** 25 widgets, plus 22 new ones in early testing. No paid tier, no account, no ads.
 - **Five sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa EVO, Assetto Corsa
   Rally and Wreckfest 2 are in early testing.
 - **More than overlays.** A race engineer and spotter on the radio, a Pit Wall for a second
@@ -109,18 +109,19 @@ and names. About 420 layouts are built in, so the map is there from the first se
 | <img src="docs/images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, an FFB meter to catch clipping, and steering. |
 | <img src="docs/images/options-shiftlights.png" width="380" alt="Shift lights"> | **Shift lights**: the car's own shift points or yours, in the shape and colours you like. |
 
-### All 46
+### All 47
 
 **25 widgets:** Relative, Standings, Spotter, Traffic, Delta, Lap timing, Lap log, Splits,
 Inputs, Shift lights, Fuel, Track map, Tyres, Pit helper, Session, Flags, Weather, Dash, G-force,
 Suspension, Car attitude, Wheelspin, Brake temps, Damage and Stage profile.
 
-**21 in early testing**, new and still being tried out in real races:
+**22 in early testing**, new and still being tried out in real races:
 - **On track:** Radar, Faster classes, Standings strip, Delta trace, Lap time spread, Race events
   and Lap Map.
 - **For your broadcast:** Timing Tower, On Camera, Battle Box, Race Ticker, Race info, Starting
   grid, Results, Pit lane, Driver card, Head to head, Camera car dash, Stream chat, Radio and
   Webcam.
+- **For your PC:** Performance.
 
 **[Every widget, with pictures and the sims each one works in →](docs/widgets.md)**
 
@@ -322,6 +323,14 @@ the way Task Manager shows it.
 ---
 
 ## What's new
+
+**0.44: a clearer usage count.** The anonymous count sends only a random number made up for your
+install, the version and whether you're on track. Turn it off on the About & updates page and it
+forgets the number.
+
+**0.43: the Performance widget.** One line showing how your rig is coping: frame rate, frame time,
+the lowest frame rate of the last 30 seconds, iRacing's main thread and your ping, next to your
+CPU, GPU and memory. A number turns amber when it's what holds you back.
 
 **0.42: VR, very early and pending beta test.** Your widgets inside your headset, through SteamVR
 or OpenXR. It hasn't been used in a real headset by beta testers yet, so expect problems, and
