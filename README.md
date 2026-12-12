@@ -27,7 +27,7 @@ subscription, and running several overlays cost frames. So it's one app, and all
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **45 widgets, nothing locked.** 25 widgets, plus 20 new ones in early testing. No paid tier, no account, no ads.
+- **46 widgets, nothing locked.** 25 widgets, plus 21 new ones in early testing. No paid tier, no account, no ads.
 - **Four sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa
   Rally are in early testing.
 - **More than overlays.** A Pit Wall for a second screen, every widget in OBS, a TV-style
@@ -183,6 +183,8 @@ picture. It has its own page and its own switch, apart from the Pit Wall and the
 - **Scenes:** a starting grid and event card before the green, the race, and the results after
   the flag. Auto switches with the session, or pick one yourself.
 - **Your stream chat** from Twitch, YouTube or both, and **who's on the radio** as a lower third.
+- **Your camera,** live in the broadcast window and on the Pit Wall, straight from your webcam or
+  from OBS's projector of it, as a rounded box or a circle.
 - **The camera car up close:** a driver card, a head to head with lap and sector times, and a
   dash with gear, speed and revs. A pit lane board shows stops and lane times.
 - **A driver book** for broadcast names, three-letter codes, teams, team colours, countries and
@@ -282,6 +284,10 @@ the way Task Manager shows it.
 ---
 
 ## What's new
+
+**0.41: your camera, live.** The Webcam piece puts your camera on the Pit Wall, over the game and
+in the broadcast window. Read your webcam directly, or show OBS's Windowed Projector so OBS keeps
+the camera. Fill or fit, zoom, mirror, rounded or a circle, and it pauses whenever nobody can see it.
 
 **0.33.2: race in clean air.** The voice on the radio is now your race engineer and spotter, and
 the Timing Tower can fill the height of its box, so the Endurance and League broadcast templates
