@@ -108,8 +108,12 @@ series or league.
 
 ## VR (very early)
 
-Your widgets inside your headset, through SteamVR or OpenXR. It hasn't been used in a real headset
-by beta testers yet, so expect problems.
+> [!WARNING]
+> **VR is a very, very early feature, pending beta test.** It hasn't been used in a real headset by
+> beta testers yet. Expect problems: it may not work with your headset, may put widgets in the wrong
+> place and may cost frames. Try it in a test session, never in a race that matters.
+
+Your widgets inside your headset, through SteamVR or OpenXR.
 
 **[Read this before you switch it on →](docs/vr.md)**
 
