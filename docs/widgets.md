@@ -135,7 +135,7 @@ New widgets, tried out in real races before they lose the *early testing* badge.
 
 ## For your broadcast
 
-Made for the [Broadcast](../README.md#broadcast) page, and each one works in OBS on its own too.
+Made for the [Broadcast](broadcast.md) page, and each one works in OBS on its own too.
 All in early testing.
 
 | | |
