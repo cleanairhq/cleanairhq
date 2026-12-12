@@ -10,21 +10,17 @@ support buys the time to build it sooner.
 ## Next
 
 **Finish what's shipped**
-- **Track guides on the radio.** Your race engineer calling each corner by name on your first laps
-  of practice and qualifying, with a tip for each. The corners are on the map already; the radio
-  calls come next, with corner names at Road Atlanta and more tracks.
-- **Out of early testing.** Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa Rally, the race
-  engineer and spotter, Career, Broadcast and the newest widgets, each tried in real races and
-  finished.
+- **Track guides on more circuits.** Your race engineer calls each corner by name on 25 iRacing
+  circuits. More tracks come next.
+- **Out of early testing.** Le Mans Ultimate, Assetto Corsa EVO, Assetto Corsa Rally and
+  Wreckfest 2, the race engineer and spotter, Career, Broadcast and the newest widgets, each
+  tried in real races and finished.
 - **Code signing**, so Windows stops warning when you install.
 
 **Controls and streaming**
 - **Your wheel and button box as controls.** Show, hide and switch profiles from a wheel button,
   no keyboard needed.
 - **A Stream Deck plugin.** Keys that show what's on and what's off, and a key for each profile.
-- **Stream chat on screen.** Your Twitch or YouTube chat as a widget, over the game and in OBS.
-- **Any window as a Pit Wall tile.** Put another app's window in a tile, the way the Live Feed
-  shows your game: stream chat, a camera, a timing page or a team app.
 
 ## Later
 

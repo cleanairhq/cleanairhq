@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.png" alt="Clean Air. Race in clean air. Everything you race with, in one free app. 36 widgets, race engineer, Pit Wall">
+  <img src="docs/images/banner.png" alt="Clean Air. Race in clean air. Everything you race with, in one free app. 46 widgets, race engineer, Pit Wall">
 </p>
 
 <h1 align="center">Clean Air</h1>
@@ -28,10 +28,10 @@ It's a one-person project: I build it on my own, and it grows with what I want i
 the best ideas from the people who race with it.
 
 - **46 widgets, nothing locked.** 25 widgets, plus 21 new ones in early testing. No paid tier, no account, no ads.
-- **Four sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa
-  Rally are in early testing.
-- **More than overlays.** A Pit Wall for a second screen, every widget in OBS, a TV-style
-  broadcast, and a race engineer and spotter on the radio.
+- **Five sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa EVO, Assetto Corsa
+  Rally and Wreckfest 2 are in early testing.
+- **More than overlays.** A race engineer and spotter on the radio, a Pit Wall for a second
+  screen, every widget in OBS, and a TV-style broadcast with your chat and your camera.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
 - **Read-only.** It reads your sim's telemetry and never writes to the game, your files or your hardware.
 
@@ -44,7 +44,7 @@ Clean Air is in beta until 1.0. It updates itself, so fixes land as soon as they
 1. **[Download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest)**:
    `CleanAir-x.y.z.exe`. The `.zip` holds the same exe with the readme and licence notices.
 2. Double-click the exe. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
-   Releases aren't code-signed yet. To check your download is the real one, run
+   Releases aren't code-signed. To check your download is the real one, run
    `Get-FileHash .\CleanAir-x.y.z.exe` in PowerShell and compare it with the `sha256` in
    [latest.json](https://github.com/itstimwilson/cleanairhq/releases/latest/download/latest.json).
 3. Click **Install**. It installs for your Windows account only, no admin rights needed.
@@ -108,15 +108,18 @@ and names. About 420 layouts are built in, so the map is there from the first se
 | <img src="docs/images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, an FFB meter to catch clipping, and steering. |
 | <img src="docs/images/options-shiftlights.png" width="380" alt="Shift lights"> | **Shift lights**: the car's own shift points or yours, in the shape and colours you like. |
 
-### All 36
+### All 46
 
 **25 widgets:** Relative, Standings, Spotter, Traffic, Delta, Lap timing, Lap log, Splits,
 Inputs, Shift lights, Fuel, Track map, Tyres, Pit helper, Session, Flags, Weather, Dash, G-force,
 Suspension, Car attitude, Wheelspin, Brake temps, Damage and Stage profile.
 
-**11 in early testing**, new and still being tried out in real races: Radar, Faster classes,
-Standings strip, Delta trace, Lap time spread, Race events, Lap Map, Timing Tower, On Camera,
-Battle Box and Race Ticker.
+**21 in early testing**, new and still being tried out in real races:
+- **On track:** Radar, Faster classes, Standings strip, Delta trace, Lap time spread, Race events
+  and Lap Map.
+- **For your broadcast:** Timing Tower, On Camera, Battle Box, Race Ticker, Race info, Starting
+  grid, Results, Pit lane, Driver card, Head to head, Camera car dash, Stream chat, Radio and
+  Webcam.
 
 **[Every widget, with pictures and the sims each one works in →](docs/widgets.md)**
 
@@ -126,20 +129,26 @@ Battle Box and Race Ticker.
 
 ### Race engineer and spotter on the radio
 
-**In early testing.** Clean Air talks to you while you drive, in all four sims. Every recording is
+**In early testing.** Clean Air talks to you while you drive, in one casual voice, like someone
+on the pit wall who knows you. Every line is a whole recorded sentence, and all 27,000 of them are
 built into the app, so it works offline. Turn it on on the **Voice** page, pick your headset and
 press Test.
-- **Spotter:** car left, car right, three wide, clear, still there.
-- **Flags and the race:** every flag, laps and minutes to go, positions gained and lost, your
-  finishing place.
-- **Your laps:** lap times against your best, a new personal best, and the corner where you lost
-  or found time.
-- **The cars around you, by name:** about 6,000 surnames and 2,000 first names, anyone else by car
-  number. Battles, gaps, who pitted, risky drivers close by.
-- **Fuel, pits and weather:** box this lap, laps of fuel left, pit limiter, where you rejoin, rain
-  and a drying track.
+- **Spotter:** car left, car right, three wide, clear, still there. Short and calm, and sharp
+  when it's close. In iRacing, Le Mans Ultimate, Assetto Corsa EVO and Wreckfest 2.
+- **Other drivers by name, and you by yours:** "Rodriguez is coming up on you." "Nice one, Tim."
+  Thousands of surnames, said inside the sentence. Set your first name on the Voice page.
+- **Your laps:** lap times in one breath against your best, a new personal best, and the corner
+  where you lost or found time.
+- **Qualifying:** where each timed lap puts you, a new fastest lap in your class, and "bring it
+  back in" when your run is done. In solo qualifying, nothing about other cars.
+- **Track guide:** on your first laps of practice and qualifying, each corner by name as you come
+  up to it, with a tip. On 25 iRacing circuits, from Monza and Suzuka to Laguna Seca.
+- **The race:** every flag, laps to go, battles, who pitted, risky drivers close by, and a debrief
+  on the cool-down lap.
+- **Fuel, tyres and pits:** stops to the end, when the window opens, laps of fuel left, a tyre
+  going off or running hot, damage by corner, where you rejoin, rain and a drying track.
 - **How much it says is up to you:** Quiet, Normal or Talkative, each kind of call on or off, a
-  headset sound and a radio click.
+  headset sound, a radio click, and **Salty language** for a pit wall that swears.
 
 ### Pit Wall
 
@@ -192,11 +201,14 @@ picture. It has its own page and its own switch, apart from the Pit Wall and the
 - **Three broadcast looks:** Grandstand, Night Race and Paddock.
 - **1080p, 1440p or 4K.** The same layout at every size, drawn sharp for it.
 - **Make it yours:** drag pieces on a preview of the frame, size them, pick the corner each one
-  holds as it grows, and add any other widget, like the track map or the flags.
+  holds as it grows, and add any other widget, like the track map or the flags. Give any piece its
+  own theme, opacity and background, add columns to the Timing Tower, and pick what the name
+  strip shows.
 - **It follows the camera.** Switch cars while spectating or in a replay and the whole broadcast
   switches with it.
 - **Its own window**, with your game behind it, for a second screen, a commentator or a capture
-  card. Black, dark or green screen behind it instead, if you'd rather.
+  card: full screen on any display, or a window sized to 1080p or 720p in one click. Black, dark
+  or green screen behind it instead, if you'd rather.
 
 <img src="docs/images/broadcast-streamer.png" alt="The Streamer broadcast template: a ten-car tower, who's on the radio up top, the stream chat with a highlighted Super Chat, the car on camera and its dash with gear, speed and revs">
 
@@ -236,11 +248,12 @@ Everything stays on your PC, and you can turn recording off on the General page.
   <img src="docs/images/app-tour.gif" alt="A quick look around the Clean Air app: the widgets, the Relative, Standings and Track Map settings with live previews, the Layout page, the Pit Wall, the OBS page, themes and profiles">
 </p>
 
-**17 themes**, each with its own colours, fonts and panel style, and all of it adjustable.
+**20 themes**, each with its own colours, fonts and panel style, and all of it adjustable.
 Any widget can wear a different theme from the rest.
-League themes add your league's colours and logo to the Relative and Standings.
+Channel and league themes wear your brand: its two-colour gradient on the header bars and a rim
+around every panel, with your logo on the bar.
 
-<img src="docs/images/themes.png" alt="The same relative in all 17 theme presets">
+<img src="docs/images/themes.png" alt="The same relative in all 20 theme presets">
 
 **Pick your columns**, from four to fourteen.
 
@@ -289,14 +302,20 @@ the way Task Manager shows it.
 in the broadcast window. Read your webcam directly, or show OBS's Windowed Projector so OBS keeps
 the camera. Fill or fit, zoom, mirror, rounded or a circle, and it pauses whenever nobody can see it.
 
-**0.33.2: race in clean air.** The voice on the radio is now your race engineer and spotter, and
-the Timing Tower can fill the height of its box, so the Endurance and League broadcast templates
-run the standings down the whole left side.
+**0.40: the race engineer knows the track.** Corners called by name on 25 iRacing circuits,
+qualifying calls after every timed lap, a race debrief, pit strategy, and tyres and damage by
+corner.
 
-**0.33: every corner, more maps.** Turn numbers the way the circuits number them at 27 road
-courses, corner names at 96 more layouts, built-in maps for 10 Assetto Corsa EVO tracks and for
-Miami, Mexico City, Portland and Thruxton, and Le Mans Ultimate's own track outline, so its map is
-complete from the start.
+**0.39: a spotter for Assetto Corsa EVO,** problem reports you send only when you say so, and a
+smoother Wreckfest 2 track map.
+
+**0.38: the league broadcast pack.** Stream chat, who's on the radio, a starting grid, results,
+a pit lane board, a driver card, a head to head, a camera car dash, scenes, a driver book, three
+new templates and three broadcast looks.
+
+**0.37: Wreckfest 2,** in early testing. **0.36: a new race engineer and spotter,** recorded from
+scratch, with drivers by name and your brand on every widget. **0.34 and 0.35:** the Pit Wall and
+broadcast at a third of the CPU in OBS, and the broadcast full screen and sharp on a 4K TV.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/itstimwilson/cleanairhq/releases).
@@ -307,10 +326,14 @@ Every release, and what changed in each, is on the
 
 **Is it really free?** Yes, and it will stay that way.
 
-**Which sims does it work with?** iRacing, Le Mans Ultimate, Assetto Corsa EVO and Assetto
-Corsa Rally. Clean Air finds the one you're running by itself. iRacing has every widget; the
-other three are in early testing, and each widget's page says which sims it works in. The
+**Which sims does it work with?** iRacing, Le Mans Ultimate, Assetto Corsa EVO, Assetto Corsa
+Rally and Wreckfest 2. Clean Air finds the one you're running by itself. iRacing has every widget;
+the other four are in early testing, and each widget's page says which sims it works in. The
 [roadmap](ROADMAP.md) says what's next.
+
+**How do I set up Wreckfest 2?** Go to **General → Wreckfest 2 setup** in Clean Air. It shows the
+line to paste into the game's telemetry file and a button that opens the folder, then tells you
+when telemetry is coming in. SimHub and other apps keep working alongside it.
 
 **Does it work in VR?** No. The widgets, Pit Wall and Live Feed are for your monitors.
 
@@ -331,13 +354,16 @@ apps like this.
 **Does it send anything online?** Two things, and you can turn off both on the **About &
 updates** page: the update check when the app starts, and an anonymous usage count. The count
 downloads a tiny file from Clean Air's GitHub releases now and then, and GitHub's download count
-tells me how many people use it. No ID, no name, nothing about your sessions.
+tells me how many people use it. No ID, no name, nothing about your sessions. If Clean Air crashes
+or freezes, it keeps a short report and asks you whether to send it, with your user name, PC name,
+folders and email taken out. Press **See what's sent** to read it first.
 
 **My track map looks a bit off.** Drive one clean lap: Clean Air checks the built-in map against
 your line and switches to yours if they disagree. For an exact map, record a few laps with Alt+L.
 
-**Bug or idea?** [Open an issue](https://github.com/itstimwilson/cleanairhq/issues) or tell me on
-Discord and I'll fix it. The log in `%APPDATA%\CleanAir\logs` helps a lot.
+**Bug or idea?** Use **Report a problem** on the About page,
+[open an issue](https://github.com/itstimwilson/cleanairhq/issues) or tell me on Discord, and I'll
+fix it. The log in `%APPDATA%\CleanAir\logs` helps a lot.
 
 ---
 

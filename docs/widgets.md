@@ -1,6 +1,6 @@
 # Every Clean Air widget
 
-Clean Air has 36 widgets: 25, plus 11 new ones in early testing. Every widget can be moved,
+Clean Air has 46 widgets: 25, plus 21 new ones in early testing. Every widget can be moved,
 resized, scaled from 65% to 200%, and given its own opacity and show/hide rules. Each widget's
 page in the app shows which sims it works in.
 
@@ -10,7 +10,8 @@ page in the app shows which sims it works in.
 - [Your lap](#your-lap): Delta, Lap timing, Lap log, Splits, Inputs, Shift lights
 - [Race and car](#race-and-car): Fuel, Track map, Tyres, Pit helper, Session, Flags, Weather, Dash, G-force
 - [Car and rally stage](#car-and-rally-stage): Suspension, Car attitude, Wheelspin, Brake temps, Damage, Stage profile
-- [In early testing](#in-early-testing): Radar, Faster classes, Standings strip, Delta trace, Lap time spread, Race events, Lap Map, Timing Tower, On Camera, Battle Box, Race Ticker
+- [In early testing](#in-early-testing): Radar, Faster classes, Standings strip, Delta trace, Lap time spread, Race events, Lap Map
+- [For your broadcast](#for-your-broadcast), in early testing: Timing Tower, On Camera, Battle Box, Race Ticker, Race info, Starting grid, Results, Pit lane, Driver card, Head to head, Camera car dash, Stream chat, Radio, Webcam
 
 ---
 
@@ -102,7 +103,7 @@ from your own telemetry. In Le Mans Ultimate the map comes from the game itself.
 ## Car and rally stage
 
 What the car itself is doing. Suspension and Car attitude work in every sim; the others need data
-only Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa Rally share.
+only some sims share.
 
 | | |
 |---|---|
@@ -110,7 +111,7 @@ only Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa Rally share.
 | | **Car attitude**: pitch and roll, drawn as the car from the side and from behind. |
 | | **Wheelspin**: spin and lock-ups at each wheel. Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa Rally. |
 | | **Brake temps**: each corner's brake temperature, from cold to fading. Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa Rally. |
-| | **Damage**: body and suspension damage, part by part. Le Mans Ultimate and Assetto Corsa EVO. |
+| | **Damage**: body and suspension damage, part by part. Le Mans Ultimate, Assetto Corsa EVO and Wreckfest 2. |
 | | **Stage profile**: the rally stage's climbs and drops, with you on it and the climb left. Assetto Corsa Rally. |
 
 ---
@@ -121,17 +122,37 @@ New widgets, tried out in real races before they lose the *early testing* badge.
 
 | | |
 |---|---|
-| <img src="images/widgets/radar.png" width="380" alt="Radar"> | **Radar**: the cars around you from above, the ones alongside marked. The Spotter also gets blind-spot bars that fill as a car comes alongside. iRacing and Le Mans Ultimate. |
+| <img src="images/widgets/radar.png" width="380" alt="Radar"> | **Radar**: the cars around you from above, the ones alongside marked. The Spotter also gets blind-spot bars that fill as a car comes alongside. iRacing, Le Mans Ultimate and Wreckfest 2. |
 | <img src="images/widgets/closing.png" width="380" alt="Faster classes"> | **Faster classes**: in multiclass races, the faster cars catching you, the seconds until they reach you and the corner where they will. iRacing and Le Mans Ultimate. |
 | <img src="images/widgets/ticker.png" width="380" alt="Standings strip"> | **Standings strip**: the standings in one line across your screen, around you or the whole field, for streams and ultrawide screens. |
 | <img src="images/widgets/deltatrace.png" width="380" alt="Delta trace"> | **Delta trace**: your live delta across the lap, green where you're ahead and red where you're behind, with your last lap behind it and the corners numbered. |
 | <img src="images/widgets/spread.png" width="380" alt="Lap time spread"> | **Lap time spread**: your class laid out by lap time, with you, your friends and the fastest marked, and your gap to P1 pace. iRacing and Le Mans Ultimate. |
 | <img src="images/widgets/events.png" width="380" alt="Race events"> | **Race events**: off-tracks, pit stops, passes and incidents as they happen, for you, your rivals or everyone. iRacing, Le Mans Ultimate and Assetto Corsa EVO. |
 | <img src="images/lap-map.png" width="380" alt="Lap Map"> | **Lap Map**: a Pit Wall widget that draws the lap you're driving where you drove it, with your braking, slowest point and throttle at each corner. iRacing. |
-| <img src="images/widgets/bc-tower.png" width="160" alt="Timing Tower"> | **Timing Tower**: the running order the way TV shows it, with three-letter names, class colours and the car on camera lit up. Gaps to the car ahead or the leader. |
-| <img src="images/widgets/bc-oncamera.png" width="380" alt="On Camera"> | **On Camera**: a name strip for the car on camera, with position, number, flag, iRating, licence, gaps and last lap. |
+
+---
+
+## For your broadcast
+
+Made for the [Broadcast](../README.md#broadcast) page, and each one works in OBS on its own too.
+All in early testing.
+
+| | |
+|---|---|
+| <img src="images/widgets/bc-tower.png" width="160" alt="Timing Tower"> | **Timing Tower**: the running order the way TV shows it, with three-letter names, class colours and the car on camera lit up. Gaps to the car ahead or the leader, plus last lap, best lap, places gained, pit stops and iRating if you want them. |
+| <img src="images/widgets/bc-oncamera.png" width="380" alt="On Camera"> | **On Camera**: a name strip for the car on camera, with position, number, flag, iRating and licence, and the gaps, laps, tyre and stops you pick, in your order. |
 | <img src="images/widgets/bc-battle.png" width="260" alt="Battle Box"> | **Battle Box**: appears when two cars are close and shows the fight and the gap. |
 | <img src="images/widgets/bc-feed.png" width="380" alt="Race Ticker"> | **Race Ticker**: race news as it happens: fastest laps and pit stops, each held on screen for a few seconds. |
+| <img src="images/widgets/bc-raceinfo.png" width="380" alt="Race info"> | **Race info**: the event card before the green: series, track, length, field, SoF, weather and each class. |
+| <img src="images/widgets/bc-grid.png" width="380" alt="Starting grid"> | **Starting grid**: the grid two by two, with teams, a page at a time. |
+| <img src="images/widgets/bc-results.png" width="380" alt="Results"> | **Results**: the finishing order after the flag, with team, laps, best lap, stops, places gained and the gap. |
+| <img src="images/widgets/bc-pitlane.png" width="380" alt="Pit lane"> | **Pit lane**: who's in the pits, which stop it is and how long they've been in the lane. |
+| <img src="images/widgets/bc-driver.png" width="380" alt="Driver card"> | **Driver card**: the car on camera up close: picture, country, team, car, iRating, licence, best and last lap. |
+| <img src="images/widgets/bc-h2h.png" width="380" alt="Head to head"> | **Head to head**: the car on camera against the car ahead, lap by lap and sector by sector, with the gap and who's pulling away. |
+| <img src="images/widgets/bc-dash.png" width="300" alt="Camera car dash"> | **Camera car dash**: the camera car's pedals, gear, speed and revs. |
+| <img src="images/widgets/bc-chat.png" width="380" alt="Stream chat"> | **Stream chat**: your Twitch chat, your YouTube live chat, or both mixed. Mods, members and Super Chats stand out. Twitch needs only your channel name; YouTube uses your own free API key, and the Broadcast page shows you how to get one. |
+| <img src="images/widgets/bc-radio.png" width="300" alt="Radio"> | **Radio**: a lower third with the driver who's talking, in their team colour. |
+| | **Webcam**: your camera, live on the Pit Wall, over the game and in the broadcast window. Read your webcam directly, or show OBS's Windowed Projector so OBS keeps the camera. Fill or fit, zoom, mirror, rounded corners or a circle. |
 
-The Timing Tower, On Camera, Battle Box and Race Ticker are made for the
-[Broadcast](../README.md#broadcast) page, and work in OBS on their own too.
+Names, codes, teams, team colours, countries and pictures come from the **driver book** on the
+Broadcast page, and show on every widget.
