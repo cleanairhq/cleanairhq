@@ -9,8 +9,12 @@
 A second window with its own widgets, layout and settings, for a spectator TV, a spare monitor
 or a team screen. It's set up on its own page and never changes the overlays over your game.
 Full screen on any display, or in a window. Pick a ready-made layout or make your own: make
-any widget bigger and the rest flow around it. It can show always, in a session, only in
-the car, or only in races.
+any widget bigger and the rest flow around it.
+
+**When it shows** is up to you, in three parts: the game video (the Live Feed), the widgets as a
+group, and any widget with a rule of its own. Put the game up as soon as it's open, the widgets
+once you're in the car, and the standings only in races. The Pit Wall is up while anything on it
+is, and a widget that's down keeps its place.
 
 ### Ready-made layouts for your game
 

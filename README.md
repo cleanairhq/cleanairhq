@@ -136,6 +136,10 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.47: when it shows, your way.** The Pit Wall and the Broadcast each have a "When it shows"
+card: put the game video up on its own rule, the widgets as a group on theirs, and give any
+widget its own, like the stream chat or your camera from the game's menus on.
+
 **0.46: a cleaner app.** It opens on Home, with a tile and a switch for everything Clean Air puts
 out. "Overlays show" sits across the top of every page, with a new Game open choice, and the
 sidebar is shorter: pages that belong together are tabs on one page.
@@ -143,10 +147,6 @@ sidebar is shorter: pages that belong together are tabs on one page.
 **0.45: templates made for your game.** The Broadcast templates and the Pit Wall's ready-made
 layouts come in a set for each game, built only from widgets that game sends data for. Every game
 has a Live Feed layout, and there are new Hot lap, Solo stream and Rally stage templates.
-
-**0.44: a clearer usage count.** The anonymous count sends only a random number made up for your
-install, the version and whether you're on track. Turn it off on the About & updates page and it
-forgets the number.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/itstimwilson/cleanairhq/releases).

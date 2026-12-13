@@ -32,6 +32,8 @@ picture. It has its own tab under Stream and its own switch, apart from the Pit 
 - **Its own window**, with your game behind it, for a second screen, a commentator or a capture
   card: full screen on any display, or a window sized to 1080p or 720p in one click. Black, dark
   or green screen behind it instead, if you'd rather.
+- **Show each part when you want:** the game behind the pieces, the pieces as a group, and any
+  piece on a rule of its own, like the stream chat or your camera from the game's menus on.
 
 <img src="images/broadcast-streamer.png" alt="The Streamer broadcast template: a ten-car tower, who's on the radio up top, the stream chat with a highlighted Super Chat, the car on camera and its dash with gear, speed and revs">
 

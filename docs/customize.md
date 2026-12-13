@@ -14,7 +14,8 @@ The app opens on **Home**: a tile for the overlays, the Pit Wall, Stream, Voice 
 its switch, what it's doing right now and a way in.
 
 - **Overlays show**, across the top of every page: In the car, In a session, Game open or Always.
-  The Pit Wall follows it unless you give it a rule of its own, and so does any widget.
+  The Pit Wall and any widget follow it unless you give them a rule of their own. On the Pit Wall
+  and Broadcast pages, "When it shows" sets the game video, the widgets and any exceptions apart.
 - **Demo race** and **Preview** sit beside it, so you can set everything up with your sim closed.
 - The sidebar has three groups. **Outputs**: Overlays, Pit Wall, Stream, Voice and VR.
   **You**: Career, and Drivers & friends. **Setup**: Themes, Profiles, Hotkeys, Tools and Settings.
