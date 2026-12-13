@@ -17,8 +17,8 @@ when telemetry is coming in. SimHub and other apps keep working alongside it.
 or OpenXR. Read the [VR page](vr.md) before you switch it on.
 
 **Can I stream it in OBS?** Yes. Add any widget, or the whole Pit Wall, as a Browser Source from
-the OBS page in Clean Air: see [Widgets in OBS](obs.md). For a whole broadcast laid out
-for you, turn on the [Broadcast](broadcast.md) page.
+Stream, OBS sources in Clean Air: see [Widgets in OBS](obs.md). For a whole broadcast laid out
+for you, turn on [Broadcast](broadcast.md) on the same page.
 
 **The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the
 graphics driver both to Full, or both to Limited.
@@ -43,7 +43,7 @@ folders and email taken out. Press **See what's sent** to read it first.
 **My track map looks a bit off.** Drive one clean lap: Clean Air checks the built-in map against
 your line and switches to yours if they disagree. For an exact map, record a few laps with Alt+L.
 
-**Bug or idea?** Use **Report a problem** on the About page,
+**Bug or idea?** Use **Report a problem** under Settings, About & updates,
 [open an issue](https://github.com/itstimwilson/cleanairhq/issues) or tell me on Discord, and I'll
 fix it. The log in `%APPDATA%\CleanAir\logs` helps a lot.
 

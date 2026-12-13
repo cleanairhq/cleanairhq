@@ -14,7 +14,7 @@ it adds up to.
 **How it gets your iRating:** from the session information iRacing shares with apps while you
 drive, the same data the Relative shows. There's no login and Clean Air never touches your
 iRacing account. It also reads the telemetry files iRacing saves, so your past races fill in.
-Everything stays on your PC, and you can turn recording off on the General page.
+Everything stays on your PC, and you can turn recording off with the switch at the top of the Career page.
 
 ---
 

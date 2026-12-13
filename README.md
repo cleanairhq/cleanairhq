@@ -42,6 +42,16 @@ Run your sim in borderless or windowed mode. **[Install, updates and checking yo
 
 ---
 
+## One app, one switch for everything
+
+<img src="docs/images/app-home.png" width="620" alt="Clean Air's Home page: a tile for the overlays, the Pit Wall, Stream, Voice and VR, each with its switch and what it's doing now, under the Overlays show bar">
+
+Clean Air opens on Home: a tile for everything it puts out, with its switch and what it's doing
+right now. **Overlays show** sits across the top of every page, so when your widgets come up is
+always one click away: in the car, in a session, as soon as the game is open, or always.
+
+**[Getting around the app →](docs/customize.md#getting-around)**
+
 ## 47 widgets
 
 <img src="docs/images/widgets/standings.png" width="620" alt="Standings widget with GT3 and GT4 classes">
@@ -53,7 +63,7 @@ sized and themed the way you like, with only the columns you want.
 
 ## Race engineer and spotter
 
-<img src="docs/images/voice.png" width="620" alt="The Voice page in Clean Air: voice on, output, volume, how much it talks, drivers' names, your name, track guide, headset sound, radio click and salty language">
+<img src="docs/images/voice.png" width="620" alt="The Voice page in Clean Air: Radio check and the on/off switch at the top, then output, volume, how much it talks, drivers' names, your name, track guide, headset sound, radio click and salty language">
 
 A voice on the radio that calls cars alongside, your laps, the flags, fuel and pit stops, and
 knows the corners at 25 iRacing circuits. Every line is a whole recorded sentence, built in, so it
@@ -81,7 +91,7 @@ your camera, with templates made for the game you're running.
 
 ## Widgets in OBS
 
-<img src="docs/images/obs.png" width="620" alt="The OBS page in Clean Air: browser sources switched on, sharpness, frames a second, and every widget's address with its size and a Copy button">
+<img src="docs/images/obs.png" width="620" alt="Stream, OBS sources in Clean Air: browser sources switched on, sharpness, frames a second, and every widget's address with its size and a Copy button">
 
 Every widget, and the whole Pit Wall, as its own Browser Source, with a transparent background and
 sharp text at 1440p and 4K.
@@ -126,6 +136,10 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.46: a cleaner app.** It opens on Home, with a tile and a switch for everything Clean Air puts
+out. "Overlays show" sits across the top of every page, with a new Game open choice, and the
+sidebar is shorter: pages that belong together are tabs on one page.
+
 **0.45: templates made for your game.** The Broadcast templates and the Pit Wall's ready-made
 layouts come in a set for each game, built only from widgets that game sends data for. Every game
 has a Live Feed layout, and there are new Hot lap, Solo stream and Rally stage templates.
@@ -133,9 +147,6 @@ has a Live Feed layout, and there are new Hot lap, Solo stream and Rally stage t
 **0.44: a clearer usage count.** The anonymous count sends only a random number made up for your
 install, the version and whether you're on track. Turn it off on the About & updates page and it
 forgets the number.
-
-**0.43: the Performance widget.** Frame rate, frame time, your ping, CPU, GPU and memory in one
-line, with the number that holds you back in amber.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/itstimwilson/cleanairhq/releases).

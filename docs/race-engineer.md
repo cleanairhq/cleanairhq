@@ -6,8 +6,8 @@
 
 **In early testing.** Clean Air talks to you while you drive, in one casual voice, like someone
 on the pit wall who knows you. Every line is a whole recorded sentence, and all 27,000 of them are
-built into the app, so it works offline. Turn it on on the **Voice** page, pick your headset and
-press Test.
+built into the app, so it works offline. Turn it on with the switch at the top of the **Voice** page (or on Home), pick your headset and
+press Radio check.
 - **Spotter:** car left, car right, three wide, clear, still there. Short and calm, and sharp
   when it's close. In iRacing, Le Mans Ultimate, Assetto Corsa EVO and Wreckfest 2.
 - **Other drivers by name, and you by yours:** "Rodriguez is coming up on you." "Nice one, Tim."

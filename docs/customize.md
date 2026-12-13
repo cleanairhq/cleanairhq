@@ -3,8 +3,27 @@
 [Back to the README](../README.md)
 
 <p align="center">
-  <img src="images/app-tour.gif" alt="A quick look around the Clean Air app: the widgets, the Relative, Standings and Track Map settings with live previews, the Layout page, the Pit Wall, the OBS page, themes and profiles">
+  <img src="images/app-tour.gif" alt="A quick look around the Clean Air app: Home, the widgets, the Relative, Standings and Track Map settings with live previews, the Layout tab, the Pit Wall, OBS sources, themes and profiles">
 </p>
+
+## Getting around
+
+<img src="images/app-home.png" alt="Clean Air's Home page: a tile for the overlays, the Pit Wall, Stream, Voice and VR, each with its switch, what it's doing now and a way in">
+
+The app opens on **Home**: a tile for the overlays, the Pit Wall, Stream, Voice and VR, each with
+its switch, what it's doing right now and a way in.
+
+- **Overlays show**, across the top of every page: In the car, In a session, Game open or Always.
+  The Pit Wall follows it unless you give it a rule of its own, and so does any widget.
+- **Demo race** and **Preview** sit beside it, so you can set everything up with your sim closed.
+- The sidebar has three groups. **Outputs**: Overlays, Pit Wall, Stream, Voice and VR.
+  **You**: Career, and Drivers & friends. **Setup**: Themes, Profiles, Hotkeys, Tools and Settings.
+- Pages that belong together are tabs on one page. Overlays has Widgets and Layout. Stream has
+  Broadcast, OBS sources, Chat, Webcam and Stream Deck. Settings has General, Performance and
+  About & updates. Coming back opens the tab you were on.
+- Every page has its main action and its on/off switch at the top right.
+
+## Themes, columns and profiles
 
 **20 themes**, each with its own colours, fonts and panel style, and all of it adjustable.
 Any widget can wear a different theme from the rest.
@@ -31,11 +50,10 @@ profile is always the way you left it.
 
 <img src="images/app-save-bar.png" alt="The bar across the top of the app when there are unsaved changes: Save to Default, Save as new profile and Discard">
 
-- **Move things your way:** drag widgets on screen (Ctrl+Shift+E), or on the Layout page with snapping.
-- **Show only when you want:** only in the car, hide in the garage and replays, or always.
+- **Move things your way:** drag widgets on screen (Ctrl+Shift+E, or Edit on screen at the top of Overlays, Layout), or on the Layout tab with snapping.
+- **Show only when you want:** pick in the top bar, then hide in the garage, replays or chosen sessions under Settings, General, or per widget on its Visibility tab.
 - **Hotkeys** for edit mode, hiding everything, and any single widget.
 - **Share** a profile or theme, or back up everything in one file.
-- **Demo mode**, so you can set it all up with your sim closed.
 
 ---
 

@@ -6,7 +6,7 @@
 
 A whole TV-style broadcast in one OBS source, in early testing: a timing tower, a name strip for
 the car on camera, a battle box and race news, laid out inside the safe area at the edges of the
-picture. It has its own page and its own switch, apart from the Pit Wall and the OBS widgets.
+picture. It has its own tab under Stream and its own switch, apart from the Pit Wall and the OBS widgets.
 - **Templates for your game.** Pick your game and you see the templates made for it, with only the
   pieces that game sends data for. For the games that share the whole field (iRacing, Le Mans Ultimate
   and Wreckfest 2): Open wheel, Endurance, Oval, Bottom bar, League, League night, Streamer, Head to

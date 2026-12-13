@@ -151,9 +151,9 @@ All in early testing.
 | <img src="images/widgets/bc-driver.png" width="380" alt="Driver card"> | **Driver card**: the car on camera up close: picture, country, team, car, iRating, licence, best and last lap. |
 | <img src="images/widgets/bc-h2h.png" width="380" alt="Head to head"> | **Head to head**: the car on camera against the car ahead, lap by lap and sector by sector, with the gap and who's pulling away. |
 | <img src="images/widgets/bc-dash.png" width="300" alt="Camera car dash"> | **Camera car dash**: the camera car's pedals, gear, speed and revs. |
-| <img src="images/widgets/bc-chat.png" width="380" alt="Stream chat"> | **Stream chat**: your Twitch chat, your YouTube live chat, or both mixed. Mods, members and Super Chats stand out. Twitch needs only your channel name; YouTube uses your own free API key, and the Broadcast page shows you how to get one. |
+| <img src="images/widgets/bc-chat.png" width="380" alt="Stream chat"> | **Stream chat**: your Twitch chat, your YouTube live chat, or both mixed. Mods, members and Super Chats stand out. Twitch needs only your channel name; YouTube uses your own free API key, and the Chat tab under Stream shows you how to get one. |
 | <img src="images/widgets/bc-radio.png" width="300" alt="Radio"> | **Radio**: a lower third with the driver who's talking, in their team colour. |
 | | **Webcam**: your camera, live on the Pit Wall, over the game and in the broadcast window. Read your webcam directly, or show OBS's Windowed Projector so OBS keeps the camera. Fill or fit, zoom, mirror, rounded corners or a circle. |
 
 Names, codes, teams, team colours, countries and pictures come from the **driver book** on the
-Broadcast page, and show on every widget.
+Drivers & friends page, and show on every widget.
