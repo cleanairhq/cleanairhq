@@ -1,6 +1,6 @@
 # Every Clean Air widget
 
-Clean Air has 47 widgets: 25, plus 22 new ones in early testing. Every widget can be moved,
+Clean Air has 48 widgets: 25, plus 23 new ones in early testing. Every widget can be moved,
 resized, scaled from 65% to 200%, and given its own opacity and show/hide rules. Each widget's
 page in the app shows which sims it works in.
 
@@ -129,6 +129,7 @@ New widgets, tried out in real races before they lose the *early testing* badge.
 | <img src="images/widgets/spread.png" width="380" alt="Lap time spread"> | **Lap time spread**: your class laid out by lap time, with you, your friends and the fastest marked, and your gap to P1 pace. iRacing and Le Mans Ultimate. |
 | <img src="images/widgets/events.png" width="380" alt="Race events"> | **Race events**: off-tracks, pit stops, passes and incidents as they happen, for you, your rivals or everyone. iRacing, Le Mans Ultimate and Assetto Corsa EVO. |
 | <img src="images/lap-map.png" width="380" alt="Lap Map"> | **Lap Map**: a Pit Wall widget that draws the lap you're driving where you drove it, with your braking, slowest point and throttle at each corner. iRacing. |
+| <img src="images/widgets/tow.png" width="380" alt="Tow"> | **Tow**: what the car ahead is worth to you. It learns your clean-air speed down each straight, then shows the speed and the time a tow gains you there, for each straight, the lap and the session. Two styles: a card from above, or vertical, where you drive up into the tow. iRacing and Le Mans Ultimate. |
 | **Performance** | **Performance**: one line showing how your rig is coping: frame rate, frame time, the lowest frame rate of the last 30 seconds, iRacing's main thread and your ping, next to your CPU, GPU and memory. A number turns amber when it's what holds you back. CPU, GPU and memory in every sim; frames and ping in iRacing. |
 
 ---

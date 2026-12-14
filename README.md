@@ -27,7 +27,7 @@ subscription, and running several overlays cost frames. So it's one app, and all
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **47 widgets, nothing locked.** 25 widgets, plus 22 new ones in early testing. No paid tier, no account, no ads.
+- **48 widgets, nothing locked.** 25 widgets, plus 23 new ones in early testing. No paid tier, no account, no ads.
 - **Five sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa EVO, Assetto Corsa
   Rally and Wreckfest 2 are in early testing.
 - **More than overlays.** A race engineer and spotter on the radio, a Pit Wall for a second
@@ -52,7 +52,7 @@ always one click away: in the car, in a session, as soon as the game is open, or
 
 **[Getting around the app →](docs/customize.md#getting-around)**
 
-## 47 widgets
+## 48 widgets
 
 <img src="docs/images/widgets/standings.png" width="620" alt="Standings widget with GT3 and GT4 classes">
 
@@ -136,6 +136,10 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.48: Tow.** A new widget in early testing shows what the car ahead is worth to you: the speed
+and the time a tow gains you down each straight, measured against your own clean-air pace, for
+the lap and the session. iRacing and Le Mans Ultimate.
+
 **0.47: when it shows, your way.** The Pit Wall and the Broadcast each have a "When it shows"
 card: put the game video up on its own rule, the widgets as a group on theirs, and give any
 widget its own, like the stream chat or your camera from the game's menus on.
@@ -143,10 +147,6 @@ widget its own, like the stream chat or your camera from the game's menus on.
 **0.46: a cleaner app.** It opens on Home, with a tile and a switch for everything Clean Air puts
 out. "Overlays show" sits across the top of every page, with a new Game open choice, and the
 sidebar is shorter: pages that belong together are tabs on one page.
-
-**0.45: templates made for your game.** The Broadcast templates and the Pit Wall's ready-made
-layouts come in a set for each game, built only from widgets that game sends data for. Every game
-has a Live Feed layout, and there are new Hot lap, Solo stream and Rally stage templates.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/itstimwilson/cleanairhq/releases).
