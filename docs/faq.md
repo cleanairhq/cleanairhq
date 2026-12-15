@@ -22,7 +22,7 @@ when telemetry is coming in. SimHub and other apps keep working alongside it.
 or OpenXR. Read the [VR page](vr.md) before you switch it on.
 
 **Can I stream it in OBS?** Yes. Add any widget, or the whole Pit Wall, as a Browser Source from
-Stream, OBS sources in Clean Air: see [Widgets in OBS](obs.md). For a whole broadcast laid out
+Stream, OBS sources in Clean Air, or from the widget's own page, where its address shows right under the name: see [Widgets in OBS](obs.md). For a whole broadcast laid out
 for you, turn on [Broadcast](broadcast.md) on the same page.
 
 **The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the
