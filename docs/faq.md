@@ -38,7 +38,7 @@ apps like this.
 **Does it send anything online?** Two things, both completely optional: switch either off on the
 **About & updates** page. The update check when the app starts, and an anonymous usage count. The
 count sends a random number made up for your install, the app's version and whether you're on
-track, every 10 minutes, so I can see how many people use Clean Air and how many come back. The
+track, when Clean Air opens and every 10 minutes while it's open, so I can see how many people use Clean Air and how many come back. It's sent whether update checks are on or off. The
 number is random: it isn't taken from your PC, your name or your sim account, and nothing about
 your sessions is sent. Cloudflare, which receives the count, tells me which country it comes from;
 your IP address isn't kept. Turn the count off and it stops straight away and forgets the number. If Clean Air crashes
