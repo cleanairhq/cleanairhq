@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.png" alt="Clean Air. Race in clean air. Everything you race with, in one free app. 47 widgets, race engineer, Pit Wall">
+  <img src="docs/images/banner-v2.png" alt="Clean Air. Race in clean air. Everything you race with, in one free app. 54 widgets, race engineer, Pit Wall">
 </p>
 
 <h1 align="center">Clean Air</h1>
@@ -27,7 +27,7 @@ subscription, and running several overlays cost frames. So it's one app, and all
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **48 widgets, nothing locked.** 25 widgets, plus 23 new ones in early testing. No paid tier, no account, no ads.
+- **54 widgets, nothing locked.** 25 widgets, plus 29 new ones in early testing. No paid tier, no account, no ads.
 - **Five sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa EVO, Assetto Corsa
   Rally and Wreckfest 2 are in early testing.
 - **More than overlays.** A race engineer and spotter on the radio, a Pit Wall for a second
@@ -52,7 +52,7 @@ always one click away: in the car, in a session, as soon as the game is open, or
 
 **[Getting around the app →](docs/customize.md#getting-around)**
 
-## 48 widgets
+## 54 widgets
 
 <img src="docs/images/widgets/standings.png" width="620" alt="Standings widget with GT3 and GT4 classes">
 
@@ -85,7 +85,9 @@ a team screen. Ready-made layouts for each game, or build your own.
 <img src="docs/images/broadcast.png" alt="The Open wheel broadcast template: a 20-car timing tower down the left, a fastest-lap banner, the name strip for the car on camera and a battle box along the bottom">
 
 A TV-style broadcast in one OBS source: timing tower, name strip, battles, your stream chat and
-your camera, with templates made for the game you're running.
+your camera, with templates made for the game you're running. There's a phone broadcast and a
+phone Pit Wall too, at 9:16, for TikTok and other phone streams. It follows the race on its own: a flag
+banner and caution count, the restart lineup under yellow, and a podium when the results go up.
 
 **[Templates, scenes and pieces →](docs/broadcast.md)**
 
@@ -136,17 +138,19 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.50: a broadcast that follows the race.** Broadcast pieces come on air for the race's moments
+and go again by themselves: a flag banner, a caution counter, the restart lineup two by two, a
+podium and then the full classification, a top bar with the leaders, and the race card and grid
+once before the green. A Race day template has it all, and Show now / Hide now put any piece up
+by hand, from the app or a Stream Deck. The broadcast window can fill itself with the game, too.
+
+**0.49: built for phone streams.** A phone broadcast and a phone Pit Wall, each its own 1080 × 1920
+OBS source for TikTok and other phone streams: eight templates with bigger text, kept clear of the
+phone app's header, buttons and comments, and ten Pit Wall layouts that fill the tall screen.
+
 **0.48: Tow.** A new widget in early testing shows what the car ahead is worth to you: the speed
 and the time a tow gains you down each straight, measured against your own clean-air pace, for
 the lap and the session. iRacing and Le Mans Ultimate.
-
-**0.47: when it shows, your way.** The Pit Wall and the Broadcast each have a "When it shows"
-card: put the game video up on its own rule, the widgets as a group on theirs, and give any
-widget its own, like the stream chat or your camera from the game's menus on.
-
-**0.46: a cleaner app.** It opens on Home, with a tile and a switch for everything Clean Air puts
-out. "Overlays show" sits across the top of every page, with a new Game open choice, and the
-sidebar is shorter: pages that belong together are tabs on one page.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/itstimwilson/cleanairhq/releases).

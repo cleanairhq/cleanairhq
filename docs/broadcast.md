@@ -31,11 +31,50 @@ picture. It has its own tab under Stream and its own switch, apart from the Pit 
   switches with it.
 - **Its own window**, with your game behind it, for a second screen, a commentator or a capture
   card: full screen on any display, or a window sized to 1080p or 720p in one click. Black, dark
-  or green screen behind it instead, if you'd rather.
+  or green screen behind it instead, if you'd rather. With the game behind it, pick Fit to show the
+  whole picture or Fill to cover the window, cropped at the edges: an ultrawide game fills a 16:9
+  broadcast with no bars.
 - **Show each part when you want:** the game behind the pieces, the pieces as a group, and any
   piece on a rule of its own, like the stream chat or your camera from the game's menus on.
 
+## Race moments
+
+Pieces can come on air for a moment in the race and go again on their own. Each piece's On air tab
+picks its moment, how long it stays up and how long it waits first:
+
+- **Before the start:** the race card for 15 seconds, then the grid, one page at a time, once through.
+- **Caution:** a flag banner with the caution number and the laps to go, and the caution counter lit.
+- **One to green:** the restart lineup, two by two in the order iRacing lines the field up behind
+  the pace car.
+- **Green, white and chequered:** a banner in the flag's colour for a few seconds.
+- **Results:** the podium with each driver's picture and the fastest lap, then the full classification.
+
+The **Race day** template has all of it, with a top bar of the leaders and the next cars' gaps across
+the top. **Show now** and **Hide now** put any piece up or take it down by hand, from the Broadcast
+page or a Stream Deck button, and the caution count can be set right if you join late. The page shows
+what's on air right now and what's waiting for its moment.
+
+<img src="images/widgets/bc-restart.png" width="420" alt="The restart lineup under a caution: the field two by two, row by row, with the double-file order from iRacing">
+
 <img src="images/broadcast-streamer.png" alt="The Streamer broadcast template: a ten-car tower, who's on the radio up top, the stream chat with a highlighted Super Chat, the car on camera and its dash with gear, speed and revs">
+
+## Phone streams (9:16)
+
+<img src="images/broadcast-phone.png" width="560" alt="Left: the Phone race template on a phone stream, a top-eight tower, race news and a battle at the top and the car on camera as a card above the comments. Right: the Race engineer phone Pit Wall, standings, fuel, tyres, lap log, weather and the lap time stacked down the tall screen">
+
+Two more OBS sources, each 1080 × 1920, for TikTok and other phone streams. Each has its own
+switch and its own tab under Stream > Broadcast.
+- **Phone broadcast.** Eight templates: Phone race, Game in the middle, Phone battle and Phone
+  minimal for the games that share the whole field; Cam and game and Cockpit for every game; Phone
+  hot lap; and Phone rally stage in Assetto Corsa Rally. Text is bigger, and every piece stays
+  clear of the phone app's header, side buttons and comments. The preview shades those parts.
+- **Phone Pit Wall.** Your Pit Wall tiles stacked in rows that fill the tall screen, on dark
+  slate, charcoal, black or see-through, with ten ready-made layouts across every game.
+- **Its own window**, tall, for apps that capture a window, such as TikTok LIVE Studio. Pick
+  where the game sits behind the pieces: filling the phone, across the middle or at the top.
+- **On Camera as a card**, with the details under the name, for narrow screens.
+- **In OBS**, add the phone source to a vertical canvas, such as the Aitum Vertical plugin's. The
+  OBS sources tab has the steps and the addresses.
 
 ---
 

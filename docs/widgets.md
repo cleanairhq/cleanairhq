@@ -1,6 +1,6 @@
 # Every Clean Air widget
 
-Clean Air has 48 widgets: 25, plus 23 new ones in early testing. Every widget can be moved,
+Clean Air has 54 widgets: 25, plus 29 new ones in early testing. Every widget can be moved,
 resized, scaled from 65% to 200%, and given its own opacity and show/hide rules. Each widget's
 page in the app shows which sims it works in.
 
@@ -154,6 +154,12 @@ All in early testing.
 | <img src="images/widgets/bc-dash.png" width="300" alt="Camera car dash"> | **Camera car dash**: the camera car's pedals, gear, speed and revs. |
 | <img src="images/widgets/bc-chat.png" width="380" alt="Stream chat"> | **Stream chat**: your Twitch chat, your YouTube live chat, or both mixed. Mods, members and Super Chats stand out. Twitch needs only your channel name; YouTube uses your own free API key, and the Chat tab under Stream shows you how to get one. |
 | <img src="images/widgets/bc-radio.png" width="300" alt="Radio"> | **Radio**: a lower third with the driver who's talking, in their team colour. |
+| <img src="images/widgets/bc-flag.png" width="380" alt="Flag banner"> | **Flag banner**: a banner in the flag's colour for a few seconds when it changes: full-course caution with its number and the laps to go, green, white and chequered. |
+| <img src="images/widgets/bc-cautions.png" width="120" alt="Caution counter"> | **Caution counter**: the race's caution count, lit while one is out. Set it right from a Stream Deck if you join late. |
+| <img src="images/widgets/bc-restart.png" width="380" alt="Restart lineup"> | **Restart lineup**: under a caution, the field two by two in the order iRacing lines it up behind the pace car. |
+| <img src="images/widgets/bc-podium.png" width="380" alt="Podium"> | **Podium**: the top three on a podium when the results are in, with their pictures, the gaps and the fastest lap. |
+| <img src="images/widgets/bc-classification.png" width="380" alt="Classification"> | **Classification**: the full finishing order in two columns, a page at a time, with the gaps and the fastest lap. |
+| <img src="images/widgets/bc-topbar.png" width="380" alt="Top bar"> | **Top bar**: the lap, the leaders with their pictures and the next cars' intervals in one strip across the top. |
 | | **Webcam**: your camera, live on the Pit Wall, over the game and in the broadcast window. Read your webcam directly, or show OBS's Windowed Projector so OBS keeps the camera. Fill or fit, zoom, mirror, rounded corners or a circle. |
 
 Names, codes, teams, team colours, countries and pictures come from the **driver book** on the
