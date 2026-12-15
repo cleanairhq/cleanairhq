@@ -4,10 +4,15 @@
 
 **Is it really free?** Yes, and it will stay that way.
 
-**Which sims does it work with?** iRacing, Le Mans Ultimate, Assetto Corsa EVO, Assetto Corsa
-Rally and Wreckfest 2. Clean Air finds the one you're running by itself. iRacing has every widget;
-the other four are in early testing, and each widget's page says which sims it works in. The
+**Which sims does it work with?** iRacing, Le Mans Ultimate, Assetto Corsa Competizione, Assetto
+Corsa EVO, Assetto Corsa, Assetto Corsa Rally and Wreckfest 2. Clean Air finds the one you're running
+by itself. iRacing has every widget; the other six are in early testing, and each widget's page says which sims it works in. The
 [roadmap](../ROADMAP.md) says what's next.
+
+**How do I set up Assetto Corsa Competizione?** Your own car works straight away. For the other cars,
+go to **General → Assetto Corsa Competizione setup** in Clean Air: four short steps switch on ACC's
+broadcasting connection once, a button opens the right folder, and the card tells you when Clean Air
+is connected. Clean Air connects as a listener only and never changes anything in the game.
 
 **How do I set up Wreckfest 2?** Go to **General → Wreckfest 2 setup** in Clean Air. It shows the
 line to paste into the game's telemetry file and a button that opens the folder, then tells you

@@ -28,8 +28,8 @@ It's a one-person project: I build it on my own, and it grows with what I want i
 the best ideas from the people who race with it.
 
 - **54 widgets, nothing locked.** 25 widgets, plus 29 new ones in early testing. No paid tier, no account, no ads.
-- **Five sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa EVO, Assetto Corsa
-  Rally and Wreckfest 2 are in early testing.
+- **Seven sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa Competizione, Assetto
+  Corsa EVO, Assetto Corsa, Assetto Corsa Rally and Wreckfest 2 are in early testing.
 - **More than overlays.** A race engineer and spotter on the radio, a Pit Wall for a second
   screen, every widget in OBS, and a TV-style broadcast with your chat and your camera.
 - **VR, very early.** Widgets in your headset through SteamVR or OpenXR. Pending beta test: expect problems.
@@ -138,6 +138,12 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.51: Assetto Corsa Competizione and Assetto Corsa.** ACC brings your car and the whole field:
+the Standings, the Relative and the Track Map with class places for GT3, GT4, GT2 and the cup cars,
+flags, weather, the radar and the spotter, and the broadcast templates. A card in Settings walks you
+through switching on ACC's broadcasting connection once. The original Assetto Corsa reads your car,
+your laps with a live delta to your best, your place and the flags. Both are in early testing.
+
 **0.50: a broadcast that follows the race.** Broadcast pieces come on air for the race's moments
 and go again by themselves: a flag banner, a caution counter, the restart lineup two by two, a
 podium and then the full classification, a top bar with the leaders, and the race card and grid
@@ -148,10 +154,6 @@ by hand, from the app or a Stream Deck. The broadcast window can fill itself wit
 OBS source for TikTok and other phone streams: eight templates with bigger text, kept clear of the
 phone app's header, buttons and comments, and ten Pit Wall layouts that fill the tall screen.
 
-**0.48: Tow.** A new widget in early testing shows what the car ahead is worth to you: the speed
-and the time a tow gains you down each straight, measured against your own clean-air pace, for
-the lap and the session. iRacing and Le Mans Ultimate.
-
 Every release, and what changed in each, is on the
 [releases page](https://github.com/itstimwilson/cleanairhq/releases).
 
@@ -159,7 +161,7 @@ Every release, and what changed in each, is on the
 
 ## Questions
 
-**[FAQ →](docs/faq.md)**: which sims, Wreckfest 2 setup, OBS, running alongside SimHub, what it
+**[FAQ →](docs/faq.md)**: which sims, ACC and Wreckfest 2 setup, OBS, running alongside SimHub, what it
 sends online, and more. Questions or ideas? **[Join the Discord](https://discord.gg/eCnqstVmHq)**:
 it's where new features get picked, and where you talk to me directly.
 
