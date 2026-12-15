@@ -57,7 +57,7 @@ A faster class closing from behind, or a slower one you're about to catch.
 | | |
 |---|---|
 | <img src="images/widgets/delta.png" width="380" alt="Delta"> | **Delta**: live delta to your best, optimal or session-best lap, with sectors and gaps ahead and behind. |
-| <img src="images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, an FFB meter to catch clipping, and steering. |
+| <img src="images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, an FFB meter to catch clipping, and steering, with your own wheel if you add a picture of it (a PNG with a transparent background). |
 | <img src="images/options-shiftlights.png" width="380" alt="Shift lights"> | **Shift lights**: the car's own shift points or yours, in the shape and colours you like. |
 
 ### Lap timing, lap log and splits

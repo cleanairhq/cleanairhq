@@ -142,7 +142,8 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 the Standings, the Relative and the Track Map with class places for GT3, GT4, GT2 and the cup cars,
 flags, weather, the radar and the spotter, and the broadcast templates. A card in Settings walks you
 through switching on ACC's broadcasting connection once. The original Assetto Corsa reads your car,
-your laps with a live delta to your best, your place and the flags. Both are in early testing.
+your laps with a live delta to your best, your place and the flags. Both are in early testing. And 0.51.1 lets you put your own wheel in the Telemetry widget: a PNG with a transparent
+background, checked and previewed before it goes in.
 
 **0.50: a broadcast that follows the race.** Broadcast pieces come on air for the race's moments
 and go again by themselves: a flag banner, a caution counter, the restart lineup two by two, a
