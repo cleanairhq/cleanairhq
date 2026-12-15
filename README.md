@@ -15,7 +15,7 @@
   &nbsp;
   <a href="https://discord.gg/eCnqstVmHq"><img src="https://img.shields.io/badge/chat-Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Clean Air Discord"></a>
   &nbsp;
-  <a href="https://ko-fi.com/twilson"><img src="https://img.shields.io/badge/support-Ko--fi-ff5e6c?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Clean Air on Ko-fi"></a>
+  <a href="https://ko-fi.com/cleanairhq"><img src="https://img.shields.io/badge/support-Ko--fi-ff5e6c?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Clean Air on Ko-fi"></a>
 </p>
 
 <p align="center">
@@ -170,7 +170,7 @@ it's where new features get picked, and where you talk to me directly.
 ## Support Clean Air
 
 Clean Air is free and will stay that way. It's built by one person, in my own time: every widget,
-every release and every fix. If it helps your racing, a coffee on [Ko-fi](https://ko-fi.com/twilson)
+every release and every fix. If it helps your racing, a coffee on [Ko-fi](https://ko-fi.com/cleanairhq)
 pays for the time that goes into new widgets, new sims and keeping up with every sim.
 
 Not a tipper? Join the [Discord](https://discord.gg/eCnqstVmHq): it's where you get help, ask for

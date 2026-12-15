@@ -4,7 +4,7 @@ Clean Air's goal is to be everything you race with, in one free app. This is wha
 order. It's built by one person, so this list is what I want in my own setup plus the best ideas
 from people who use it. Have an idea, or want something moved up? Say so on the
 [Discord](https://discord.gg/eCnqstVmHq) or
-[open an issue](https://github.com/itstimwilson/cleanairhq/issues). [Ko-fi](https://ko-fi.com/twilson)
+[open an issue](https://github.com/itstimwilson/cleanairhq/issues). [Ko-fi](https://ko-fi.com/cleanairhq)
 support buys the time to build it sooner.
 
 ## Next
