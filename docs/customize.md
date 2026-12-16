@@ -32,6 +32,10 @@ Any widget can wear a different theme from the rest.
 Channel and league themes wear your brand: its two-colour gradient on the header bars and a rim
 around every panel, with your logo on the bar.
 
+The **Clean Air Livery** is Clean Air's own: a brand-blue band that fades round the corners, a soft blue glow, a white pinstripe and the logo on every panel.
+
+<img src="images/theme-livery.png" alt="Four widgets in the Clean Air Livery theme">
+
 <img src="images/themes.png" alt="The same relative in the theme presets">
 
 **Pick your columns**, from four to fourteen.
