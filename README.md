@@ -34,7 +34,7 @@ the best ideas from the people who race with it.
   screen, every widget in OBS, and a TV-style broadcast with your chat and your camera.
 - **VR, very early.** Widgets in your headset through SteamVR or OpenXR. Pending beta test: expect problems.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
-- **Read-only.** It reads your sim's telemetry and never writes to the game, your files or your hardware.
+- **Read-only, except where you click.** It reads your sim's telemetry and never writes to your game files or your hardware. The one thing it sends a game: iRacing camera and replay commands, and only when you click a button in the Director.
 
 
 **[Download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest)**, run it and click **Install**: no admin rights, and it updates itself.
@@ -138,22 +138,25 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.53: the Director.** A new page under On stream, and a window you can pop out on a second
+screen, for running a broadcast: every iRacing camera, the whole field in running order, the
+replay (incidents, laps, slow motion, straight back to live), the broadcast's graphics on and off
+with a click, and the chat (pin a line, hide a line, clear it). The broadcast is now built where
+it shows: click a piece on the frame and it opens in the widget editor with its own preview.
+Broadcast pieces can follow the car on screen, and every widget that shows places can show them
+at the line or in real time.
+
+**0.52: a new settings window.** Everything grouped by where it goes: on your screens, on stream,
+on the radio, you, and setup. Every page opens with its status at a glance, widget pages show
+where each widget is used and give it a bigger live preview, and Check for updates is always one
+click away. 0.52.3 turns Le Mans Ultimate's wheel in the Telemetry widget with your real wheel.
+
 **0.51: Assetto Corsa Competizione and Assetto Corsa.** ACC brings your car and the whole field:
 the Standings, the Relative and the Track Map with class places for GT3, GT4, GT2 and the cup cars,
 flags, weather, the radar and the spotter, and the broadcast templates. A card in Settings walks you
 through switching on ACC's broadcasting connection once. The original Assetto Corsa reads your car,
 your laps with a live delta to your best, your place and the flags. Both are in early testing. And 0.51.1 lets you put your own wheel in the Telemetry widget: a PNG with a transparent
 background, checked and previewed before it goes in. 0.51.2 puts each widget's OBS address on its own page, with the size and Copy, and if OBS is off it says so and switches on right there.
-
-**0.50: a broadcast that follows the race.** Broadcast pieces come on air for the race's moments
-and go again by themselves: a flag banner, a caution counter, the restart lineup two by two, a
-podium and then the full classification, a top bar with the leaders, and the race card and grid
-once before the green. A Race day template has it all, and Show now / Hide now put any piece up
-by hand, from the app or a Stream Deck. The broadcast window can fill itself with the game, too.
-
-**0.49: built for phone streams.** A phone broadcast and a phone Pit Wall, each its own 1080 × 1920
-OBS source for TikTok and other phone streams: eight templates with bigger text, kept clear of the
-phone app's header, buttons and comments, and ten Pit Wall layouts that fill the tall screen.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/itstimwilson/cleanairhq/releases).
