@@ -7,7 +7,7 @@
 <p align="center"><b>Everything you race with, in one free app.</b></p>
 
 <p align="center">
-  <a href="https://github.com/itstimwilson/cleanairhq/releases/latest"><img src="https://img.shields.io/github/v/release/itstimwilson/cleanairhq?label=download&style=for-the-badge&color=3b9eff" alt="Download the latest release"></a>
+  <a href="https://github.com/cleanairhq/cleanairhq/releases/latest"><img src="https://img.shields.io/github/v/release/cleanairhq/cleanairhq?label=download&style=for-the-badge&color=3b9eff" alt="Download the latest release"></a>
   &nbsp;
   <img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64--bit-2b2f36?style=for-the-badge" alt="Windows 10 / 11, 64-bit">
   &nbsp;
@@ -37,7 +37,7 @@ the best ideas from the people who race with it.
 - **Read-only, except where you click.** It reads your sim's telemetry and never writes to your game files or your hardware. It sends a game two things: Assetto Corsa Competizione a message to register as a listener on its broadcasting connection (and to sign off when Clean Air closes), and iRacing camera and replay commands, only when you click a button in the Director.
 
 
-**[Download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest)**, run it and click **Install**: no admin rights, and it updates itself.
+**[Download the latest release](https://github.com/cleanairhq/cleanairhq/releases/latest)**, run it and click **Install**: no admin rights, and it updates itself.
 Run your sim in borderless or windowed mode. **[Install, updates and checking your download →](docs/install.md)**
 
 ---
@@ -165,7 +165,7 @@ where each widget is used and give it a bigger live preview, and Check for updat
 click away. 0.52.3 turns Le Mans Ultimate's wheel in the Telemetry widget with your real wheel.
 
 Every release, and what changed in each, is on the
-[releases page](https://github.com/itstimwilson/cleanairhq/releases).
+[releases page](https://github.com/cleanairhq/cleanairhq/releases).
 
 ---
 

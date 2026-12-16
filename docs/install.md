@@ -4,12 +4,12 @@
 
 Clean Air is in beta until 1.0. It updates itself, so fixes land as soon as they're out.
 
-1. **[Download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest)**:
+1. **[Download the latest release](https://github.com/cleanairhq/cleanairhq/releases/latest)**:
    `CleanAir-x.y.z.exe`. The `.zip` holds the same exe with the readme and licence notices.
 2. Double-click the exe. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
    Releases aren't code-signed. To check your download is the real one, run
    `Get-FileHash .\CleanAir-x.y.z.exe` in PowerShell and compare it with the `sha256` in
-   [latest.json](https://github.com/itstimwilson/cleanairhq/releases/latest/download/latest.json).
+   [latest.json](https://github.com/cleanairhq/cleanairhq/releases/latest/download/latest.json).
 3. Click **Install**. It installs for your Windows account only, no admin rights needed.
 
 **Run your sim in borderless or windowed mode.** Overlays can't show over exclusive fullscreen.

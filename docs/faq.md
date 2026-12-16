@@ -49,7 +49,7 @@ folders and email taken out. Press **See what's sent** to read it first.
 your line and switches to yours if they disagree. For an exact map, record a few laps with Alt+L.
 
 **Bug or idea?** Use **Report a problem** under Settings, About & updates,
-[open an issue](https://github.com/itstimwilson/cleanairhq/issues) or tell me on Discord, and I'll
+[open an issue](https://github.com/cleanairhq/cleanairhq/issues) or tell me on Discord, and I'll
 fix it. The log in `%APPDATA%\CleanAir\logs` helps a lot.
 
 ---
