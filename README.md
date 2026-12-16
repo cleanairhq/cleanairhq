@@ -7,7 +7,7 @@
 <p align="center"><b>Everything you race with, in one free app.</b></p>
 
 <p align="center">
-  <a href="https://github.com/cleanairhq/cleanairhq/releases/latest"><img src="https://img.shields.io/github/v/release/cleanairhq/cleanairhq?label=download&style=for-the-badge&color=3b9eff" alt="Download the latest release"></a>
+  <a href="https://github.com/cleanairhq/cleanairhq/releases/latest"><img src="https://img.shields.io/github/v/release/cleanairhq/cleanairhq?label=download&style=for-the-badge&color=31b6f2" alt="Download the latest release"></a>
   &nbsp;
   <img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64--bit-2b2f36?style=for-the-badge" alt="Windows 10 / 11, 64-bit">
   &nbsp;
@@ -149,7 +149,7 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
-**0.54: two new widgets from your requests, and Draws at.** The **Odometer** counts the miles you drive, on rolling number wheels, digital segments or the clean look, with a trip line, and carries on from the reading you had in another program. The **Pit plan** shows your next stop from the pit menu: fuel, tyres and pressures, the tank after, fast repair and tear-off. **Draws at** lets the Pit Wall and the broadcast window draw at 1440p, 1080p or 720p, for lighter PCs on big screens. And the spotter got sharper: slow means slow for that part of the track, no calls after your chequered, and your qualifying place once the times are in. 0.54.1 adds the **Clean Air Livery** theme, and Le Mans Ultimate now shows green on the Flag widget, reads your pit limiter and resets per-session widgets each session.
+**0.54: two new widgets from your requests, and Draws at.** The **Odometer** counts the miles you drive, on rolling number wheels, digital segments or the clean look, with a trip line, and carries on from the reading you had in another program. The **Pit plan** shows your next stop from the pit menu: fuel, tyres and pressures, the tank after, fast repair and tear-off. **Draws at** lets the Pit Wall and the broadcast window draw at 1440p, 1080p or 720p, for lighter PCs on big screens. And the spotter got sharper: slow means slow for that part of the track, no calls after your chequered, and your qualifying place once the times are in. 0.54.1 adds the **Clean Air Livery** theme, and Le Mans Ultimate now shows green on the Flag widget, reads your pit limiter and resets per-session widgets each session. 0.54.2 brings a brighter Clean Air blue across the app, the Clean Air themes and the icon.
 
 **0.53: the Director.** A new page under On stream, and a window you can pop out on a second
 screen, for running a broadcast: every iRacing camera, the whole field in running order, the
