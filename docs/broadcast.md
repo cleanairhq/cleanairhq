@@ -6,7 +6,7 @@
 
 A whole TV-style broadcast in one OBS source, in early testing: a timing tower, a name strip for
 the car on camera, a battle box and race news, laid out inside the safe area at the edges of the
-picture. It has its own tab under Stream and its own switch, apart from the Pit Wall and the OBS widgets.
+picture. It has its own page under On stream and its own switch, apart from the Pit Wall and the OBS widgets.
 - **Templates for your game.** Pick your game and you see the templates made for it, with only the
   pieces that game sends data for. For the games that share the whole field (iRacing, Le Mans Ultimate
   and Wreckfest 2): Open wheel, Endurance, Oval, Bottom bar, League, League night, Streamer, Head to
@@ -62,8 +62,8 @@ what's on air right now and what's waiting for its moment.
 
 <img src="images/broadcast-phone.png" width="560" alt="Left: the Phone race template on a phone stream, a top-eight tower, race news and a battle at the top and the car on camera as a card above the comments. Right: the Race engineer phone Pit Wall, standings, fuel, tyres, lap log, weather and the lap time stacked down the tall screen">
 
-Two more OBS sources, each 1080 × 1920, for TikTok and other phone streams. Each has its own
-switch and its own tab under Stream > Broadcast.
+Both come at 1080 × 1920, for TikTok and other phone streams. The phone broadcast is the 9:16
+switch at the top of the Broadcast page; the phone Pit Wall is a wall you add on the Pit Wall page.
 - **Phone broadcast.** Eight templates: Phone race, Game in the middle, Phone battle and Phone
   minimal for the games that share the whole field; Cam and game and Cockpit for every game; Phone
   hot lap; and Phone rally stage in Assetto Corsa Rally. Text is bigger, and every piece stays

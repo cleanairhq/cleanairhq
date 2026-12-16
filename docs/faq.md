@@ -10,11 +10,11 @@ by itself. iRacing has every widget; the other six are in early testing, and eac
 [roadmap](../ROADMAP.md) says what's next.
 
 **How do I set up Assetto Corsa Competizione?** Your own car works straight away. For the other cars,
-go to **General → Assetto Corsa Competizione setup** in Clean Air: four short steps switch on ACC's
+go to **Settings → General → Assetto Corsa Competizione setup** in Clean Air: four short steps switch on ACC's
 broadcasting connection once, a button opens the right folder, and the card tells you when Clean Air
 is connected. Clean Air connects as a listener only and never changes anything in the game.
 
-**How do I set up Wreckfest 2?** Go to **General → Wreckfest 2 setup** in Clean Air. It shows the
+**How do I set up Wreckfest 2?** Go to **Settings → General → Wreckfest 2 setup** in Clean Air. It shows the
 line to paste into the game's telemetry file and a button that opens the folder, then tells you
 when telemetry is coming in. SimHub and other apps keep working alongside it.
 
@@ -22,7 +22,7 @@ when telemetry is coming in. SimHub and other apps keep working alongside it.
 or OpenXR. Read the [VR page](vr.md) before you switch it on.
 
 **Can I stream it in OBS?** Yes. Add any widget, or the whole Pit Wall, as a Browser Source from
-Stream, OBS sources in Clean Air, or from the widget's own page, where its address shows right under the name: see [Widgets in OBS](obs.md). For a whole broadcast laid out
+OBS & stream tools → OBS sources in Clean Air, or from the widget's own page, where its address shows right under the name: see [Widgets in OBS](obs.md). For a whole broadcast laid out
 for you, turn on [Broadcast](broadcast.md) on the same page.
 
 **The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the

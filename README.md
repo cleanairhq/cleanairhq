@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner-v2.png" alt="Clean Air. Race in clean air. Everything you race with, in one free app. 54 widgets, race engineer, Pit Wall">
+  <img src="docs/images/banner-v4.png" alt="Clean Air. Race in clean air. Everything you race with, in one free app. Overlays, race engineer, spotter, Pit Wall, broadcast tools, OBS and VR">
 </p>
 
 <h1 align="center">Clean Air</h1>
@@ -34,7 +34,7 @@ the best ideas from the people who race with it.
   screen, every widget in OBS, and a TV-style broadcast with your chat and your camera.
 - **VR, very early.** Widgets in your headset through SteamVR or OpenXR. Pending beta test: expect problems.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
-- **Read-only, except where you click.** It reads your sim's telemetry and never writes to your game files or your hardware. The one thing it sends a game: iRacing camera and replay commands, and only when you click a button in the Director.
+- **Read-only, except where you click.** It reads your sim's telemetry and never writes to your game files or your hardware. It sends a game two things: Assetto Corsa Competizione a message to register as a listener on its broadcasting connection (and to sign off when Clean Air closes), and iRacing camera and replay commands, only when you click a button in the Director.
 
 
 **[Download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest)**, run it and click **Install**: no admin rights, and it updates itself.
@@ -44,10 +44,11 @@ Run your sim in borderless or windowed mode. **[Install, updates and checking yo
 
 ## One app, one switch for everything
 
-<img src="docs/images/app-home.png" width="620" alt="Clean Air's Home page: a tile for the overlays, the Pit Wall, Stream, Voice and VR, each with its switch and what it's doing now, under the Overlays show bar">
+<img src="docs/images/app-home.png" width="620" alt="Clean Air's Home page: Overlays, Pit Wall and VR on your screens, Broadcast and OBS & stream tools on stream, and Voice on the radio, each with what it's doing now and a way in, under the Overlays show bar">
 
-Clean Air opens on Home: a tile for everything it puts out, with its switch and what it's doing
-right now. **Overlays show** sits across the top of every page, so when your widgets come up is
+Clean Air opens on Home: everything it puts out, grouped by where it goes (on your screens, on
+stream and on the radio), each with its switch, what it's doing right now and a way in. The menu
+down the side follows the same groups. **Overlays show** sits across the top of every page, so when your widgets come up is
 always one click away: in the car, in a session, as soon as the game is open, or always.
 
 **[Getting around the app →](docs/customize.md#getting-around)**
@@ -63,10 +64,10 @@ sized and themed the way you like, with only the columns you want.
 
 ## Race engineer and spotter
 
-<img src="docs/images/voice.png" width="620" alt="The Voice page in Clean Air: Radio check and the on/off switch at the top, then output, volume, how much it talks, drivers' names, your name, track guide, headset sound, radio click and salty language">
+<img src="docs/images/voice.png" width="620" alt="The Voice page in Clean Air: Radio check and the on/off switch at the top, then output, volume, how much it talks and your name, headset sound, radio click and salty language, and what it calls: spotter, flags, race, fuel, pit lane, drivers' names and the track guide">
 
 A voice on the radio that calls cars alongside, your laps, the flags, fuel and pit stops, and
-knows the corners at 25 iRacing circuits. Every line is a whole recorded sentence, built in, so it
+calls the corners by name at 25 iRacing track layouts. Every line is a whole recorded sentence, built in, so it
 works offline.
 
 **[What it says, and how to set it up →](docs/race-engineer.md)**
@@ -85,8 +86,8 @@ a team screen. Ready-made layouts for each game, or build your own.
 <img src="docs/images/broadcast.png" alt="The Open wheel broadcast template: a 20-car timing tower down the left, a fastest-lap banner, the name strip for the car on camera and a battle box along the bottom">
 
 A TV-style broadcast in one OBS source: timing tower, name strip, battles, your stream chat and
-your camera, with templates made for the game you're running. There's a phone broadcast and a
-phone Pit Wall too, at 9:16, for TikTok and other phone streams. It follows the race on its own: a flag
+your camera, with templates made for the game you're running. For TikTok and other phone streams, one
+switch makes it a 9:16 phone broadcast, and you can add a phone Pit Wall as a wall of its own. It follows the race on its own: a flag
 banner and caution count, the restart lineup under yellow, and a podium when the results go up.
 
 **[Templates, scenes and pieces →](docs/broadcast.md)**
@@ -103,7 +104,7 @@ each. It sends iRacing a command only when you click.
 
 ## Widgets in OBS
 
-<img src="docs/images/obs.png" width="620" alt="Stream, OBS sources in Clean Air: browser sources switched on, sharpness, frames a second, and every widget's address with its size and a Copy button">
+<img src="docs/images/obs.png" width="620" alt="OBS & stream tools in Clean Air: browser sources on, sharpness, frames a second and port, the steps for adding one to OBS and for phone streams, and the addresses of the broadcast, the Pit Wall and every widget, each with its size and a Copy button">
 
 Every widget, and the whole Pit Wall, as its own Browser Source, with a transparent background and
 sharp text at 1440p and 4K.
@@ -112,7 +113,7 @@ sharp text at 1440p and 4K.
 
 ## Career
 
-<img src="docs/images/career.png" width="620" alt="The Career page: races, wins and average finish, licence cards with iRating and Safety Rating, and an iRating chart over four months">
+<img src="docs/images/career.png" width="620" alt="The Career page: races, wins, podiums and average finish, licence cards with iRating, Safety Rating and the last 30 days, and an iRating chart over four months">
 
 Every session you drive, saved on your PC: results, best laps, and in iRacing your licences,
 iRating and Safety Rating over time.
@@ -147,6 +148,13 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 ---
 
 ## What's new
+
+**0.53.2: a smoother OBS feed.** Widgets, the Pit Wall and the broadcast play back evenly in OBS
+and Streamlabs: every frame is ready before it shows and lands on the browser source's own redraw.
+Streaming at 60 frames a second? Set Frames a second to 60 under Browser sources in Clean Air, and
+the browser source's own FPS to 60.
+
+**0.53.1: a smoother lap timer.** The running lap now moves at the refresh rate you set for it.
 
 **0.53: the Director.** A new page under On stream, and a window you can pop out on a second
 screen, for running a broadcast: every iRacing camera, the whole field in running order, the
