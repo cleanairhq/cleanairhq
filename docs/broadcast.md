@@ -76,6 +76,8 @@ switch and its own tab under Stream > Broadcast.
 - **In OBS**, add the phone source to a vertical canvas, such as the Aitum Vertical plugin's. The
   OBS sources tab has the steps and the addresses.
 
+To run the broadcast live (cameras, drivers, replay, pieces on and off air, chat), use the **[Director](director.md)**.
+
 ---
 
 [Back to the README](../README.md)
