@@ -91,6 +91,16 @@ banner and caution count, the restart lineup under yellow, and a podium when the
 
 **[Templates, scenes and pieces →](docs/broadcast.md)**
 
+## Director
+
+<img src="docs/images/director.png" width="620" alt="The Director page in Clean Air: a button for every iRacing camera, every driver in running order with class colours, and the replay controls">
+
+A control panel for running your broadcast, on the page or popped out on a second screen: every
+iRacing camera, every driver, the replay, your broadcast's graphics and your stream chat, one click
+each. It sends iRacing a command only when you click.
+
+**[Cameras, drivers, replay, graphics and chat →](docs/director.md)**
+
 ## Widgets in OBS
 
 <img src="docs/images/obs.png" width="620" alt="Stream, OBS sources in Clean Air: browser sources switched on, sharpness, frames a second, and every widget's address with its size and a Copy button">
