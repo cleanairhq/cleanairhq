@@ -27,6 +27,8 @@ The cars around you with the real gap to each. Lapped cars in amber, cars lappin
 - Friends and teammates tinted; header and footer bars for SoF, laps left, incidents and more.
 - Risky drivers in red, with how many times they've gone off or their safety rating, so you know
   who to give room.
+- **The whole field:** pick Shows, The whole field, and it lists every car in road order from the leader back
+  round the lap, with nobody in the middle and each gap to the car one row up.
 
 ### Standings
 <img src="images/widgets/standings.png" width="620" alt="Standings widget with GT3 and GT4 classes">

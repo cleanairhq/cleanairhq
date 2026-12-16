@@ -34,7 +34,8 @@ picture. It has its own page under On stream and its own switch, apart from the 
   or green screen behind it instead, if you'd rather. With the game behind it, pick Fit to show the
   whole picture or Fill to cover the window, cropped at the edges: an ultrawide game fills a 16:9
   broadcast with no bars. On a lighter PC, **Draws at** on the Screen tab draws it at 1440p, 1080p or 720p and
-  your graphics card stretches it to fill.
+  your graphics card stretches it to fill. **Game picture handled by** picks the graphics card or the processor for the
+  game behind the pieces.
 - **Show each part when you want:** the game behind the pieces, the pieces as a group, and any
   piece on a rule of its own, like the stream chat or your camera from the game's menus on.
 
