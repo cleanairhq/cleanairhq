@@ -27,7 +27,7 @@ subscription, and running several overlays cost frames. So it's one app, and all
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **54 widgets, nothing locked.** 25 widgets, plus 29 new ones in early testing. No paid tier, no account, no ads.
+- **Every widget free, nothing locked.** New ones arrive in early testing first. No paid tier, no account, no ads.
 - **Seven sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa Competizione, Assetto
   Corsa EVO, Assetto Corsa, Assetto Corsa Rally and Wreckfest 2 are in early testing.
 - **More than overlays.** A race engineer and spotter on the radio, a Pit Wall for a second
@@ -53,7 +53,7 @@ always one click away: in the car, in a session, as soon as the game is open, or
 
 **[Getting around the app →](docs/customize.md#getting-around)**
 
-## 54 widgets
+## Widgets
 
 <img src="docs/images/widgets/standings.png" width="620" alt="Standings widget with GT3 and GT4 classes">
 
@@ -122,9 +122,9 @@ iRating and Safety Rating over time.
 
 ## Make it yours
 
-<img src="docs/images/themes.png" alt="The same relative in all 20 theme presets">
+<img src="docs/images/themes.png" alt="The same relative in the theme presets">
 
-20 themes, your own brand on every widget, and profiles that switch by themselves for your car,
+Themes from glass to broadcast, your own brand on every widget, and profiles that switch by themselves for your car,
 series or league.
 
 **[Themes, profiles, layouts and hotkeys →](docs/customize.md)**

@@ -27,12 +27,12 @@ stream and on the radio), each with its switch, what it's doing right now and a 
 
 ## Themes, columns and profiles
 
-**20 themes**, each with its own colours, fonts and panel style, and all of it adjustable.
+**Themes**, each with its own colours, fonts and panel style, and all of it adjustable.
 Any widget can wear a different theme from the rest.
 Channel and league themes wear your brand: its two-colour gradient on the header bars and a rim
 around every panel, with your logo on the bar.
 
-<img src="images/themes.png" alt="The same relative in all 20 theme presets">
+<img src="images/themes.png" alt="The same relative in the theme presets">
 
 **Pick your columns**, from four to fourteen.
 

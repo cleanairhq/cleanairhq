@@ -1,6 +1,6 @@
 # Every Clean Air widget
 
-Clean Air has 54 widgets: 25, plus 29 new ones in early testing. Every widget can be moved,
+Every Clean Air widget is free: the finished ones, and the new ones in early testing. Every widget can be moved,
 resized, scaled from 65% to 200%, and given its own opacity and show/hide rules. Each widget's
 page in the app shows which sims it works in.
 
