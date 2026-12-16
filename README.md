@@ -149,12 +149,7 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
-**0.53.2: a smoother OBS feed.** Widgets, the Pit Wall and the broadcast play back evenly in OBS
-and Streamlabs: every frame is ready before it shows and lands on the browser source's own redraw.
-Streaming at 60 frames a second? Set Frames a second to 60 under Browser sources in Clean Air, and
-the browser source's own FPS to 60.
-
-**0.53.1: a smoother lap timer.** The running lap now moves at the refresh rate you set for it.
+**0.54: two new widgets from your requests, and Draws at.** The **Odometer** counts the miles you drive, on rolling number wheels, digital segments or the clean look, with a trip line, and carries on from the reading you had in another program. The **Pit plan** shows your next stop from the pit menu: fuel, tyres and pressures, the tank after, fast repair and tear-off. **Draws at** lets the Pit Wall and the broadcast window draw at 1440p, 1080p or 720p, for lighter PCs on big screens. And the spotter got sharper: slow means slow for that part of the track, no calls after your chequered, and your qualifying place once the times are in.
 
 **0.53: the Director.** A new page under On stream, and a window you can pop out on a second
 screen, for running a broadcast: every iRacing camera, the whole field in running order, the
@@ -162,19 +157,12 @@ replay (incidents, laps, slow motion, straight back to live), the broadcast's gr
 with a click, and the chat (pin a line, hide a line, clear it). The broadcast is now built where
 it shows: click a piece on the frame and it opens in the widget editor with its own preview.
 Broadcast pieces can follow the car on screen, and every widget that shows places can show them
-at the line or in real time.
+at the line or in real time. 0.53.1 moves the running lap at the refresh rate you set, and 0.53.2 makes the OBS feed play back evenly: streaming at 60 frames a second? Set Frames a second to 60 under Browser sources in Clean Air, and the browser source's own FPS to 60.
 
 **0.52: a new settings window.** Everything grouped by where it goes: on your screens, on stream,
 on the radio, you, and setup. Every page opens with its status at a glance, widget pages show
 where each widget is used and give it a bigger live preview, and Check for updates is always one
 click away. 0.52.3 turns Le Mans Ultimate's wheel in the Telemetry widget with your real wheel.
-
-**0.51: Assetto Corsa Competizione and Assetto Corsa.** ACC brings your car and the whole field:
-the Standings, the Relative and the Track Map with class places for GT3, GT4, GT2 and the cup cars,
-flags, weather, the radar and the spotter, and the broadcast templates. A card in Settings walks you
-through switching on ACC's broadcasting connection once. The original Assetto Corsa reads your car,
-your laps with a live delta to your best, your place and the flags. Both are in early testing. And 0.51.1 lets you put your own wheel in the Telemetry widget: a PNG with a transparent
-background, checked and previewed before it goes in. 0.51.2 puts each widget's OBS address on its own page, with the size and Copy, and if OBS is off it says so and switches on right there.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/itstimwilson/cleanairhq/releases).

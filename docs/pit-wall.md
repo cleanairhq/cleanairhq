@@ -8,7 +8,7 @@
 
 A second window with its own widgets, layout and settings, for a spectator TV, a spare monitor
 or a team screen. It's set up on its own page and never changes the overlays over your game.
-Full screen on any display, or in a window. Pick a ready-made layout or make your own: make
+Full screen on any display, or in a window. On a lighter PC, **Draws at** on the Screen & look tab draws it at 1440p, 1080p or 720p and your graphics card stretches it to fill the screen, for far fewer frames on a big TV or a 4K monitor. Pick a ready-made layout or make your own: make
 any widget bigger and the rest flow around it.
 
 **When it shows** is up to you, in three parts: the game video (the Live Feed), the widgets as a

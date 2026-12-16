@@ -92,6 +92,8 @@ from your own telemetry. In Le Mans Ultimate the map comes from the game itself.
 |---|---|
 | <img src="images/widgets/tires.png" width="320" alt="Tyres"> | **Tyres**: temperatures, pressures and wear per corner. |
 | <img src="images/widgets/pit.png" width="320" alt="Pit helper"> | **Pit helper**: the speed limit and your pit service as you come in. |
+| <img src="images/widgets/pitplan.png" width="320" alt="Pit plan"> | **Pit plan**: your next stop at a glance, from the pit menu: the fuel going in, the tyres being changed with their pressures, the tank after the stop, the compound, fast repair and tear-off. iRacing and Assetto Corsa Competizione. |
+| <img src="images/widgets/odometer.png" width="320" alt="Odometer"> | **Odometer**: the miles or kilometres you've driven, on rolling number wheels, digital segments or the clean look, with a trip line for this event. Set your reading from another program and it counts on from there, saving as you drive. |
 | <img src="images/widgets/session.png" width="320" alt="Session"> | **Session**: time left, your place, incidents and SoF in one strip. |
 | | **Flags**: the flag that's out right now, big and clear, or as a trackside LED panel. |
 | | **Weather**: air and track temperature, rain and wind. |
