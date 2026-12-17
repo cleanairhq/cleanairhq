@@ -38,6 +38,7 @@ The whole field, class by class, with your class first.
 - Official order or live order, and different columns for race, qualifying and practice.
 - On the grid, before the green flag, the whole field shows in starting order.
 - When it gets narrow, the least important columns drop out first.
+- In Le Mans Ultimate, an **Energy** column (experimental) shows the fuel or energy each car has left. The Relative has it too.
 
 ### Spotter
 <img src="images/options-spotter.png" width="720" alt="Five spotter indicator styles: pill, bar, chevrons, bracket and glow">
