@@ -149,6 +149,8 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.55: OBS on its own thread, and fresh sessions in every game.** Clean Air now draws every OBS source and broadcast piece away from the app's screen work: a heavy OBS setup costs about a tenth of what it did, and the broadcast window stays smooth. In ACC, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally and Wreckfest 2, practice, qualifying and the race are now separate sessions, so laps, fuel history and the Odometer's trip start fresh at each one. Track maps save in the background, every Pit Wall waits with placeholders until you're on track, and the race engineer and spotter stays silent in Assetto Corsa Rally.
+
 **0.54: two new widgets from your requests, and Draws at.** The **Odometer** counts the miles you drive, on rolling number wheels, digital segments or the clean look, with a trip line, and carries on from the reading you had in another program. The **Pit plan** shows your next stop from the pit menu: fuel, tyres and pressures, the tank after, fast repair and tear-off. **Draws at** lets the Pit Wall and the broadcast window draw at 1440p, 1080p or 720p, for lighter PCs on big screens. And the spotter got sharper: slow means slow for that part of the track, no calls after your chequered, and your qualifying place once the times are in. 0.54.1 adds the **Clean Air Livery** theme, and Le Mans Ultimate now shows green on the Flag widget, reads your pit limiter and resets per-session widgets each session. 0.54.2 brings a brighter Clean Air blue across the app, the Clean Air themes and the icon. 0.54.3 adds the **whole field** to the Relative, a graphics card or processor choice for the broadcast window, and a steadier app under load. 0.54.4 keeps broadcast pieces inside the frame, so a Standings Strip on Largest shows whole cars.
 
 **0.53: the Director.** A new page under On stream, and a window you can pop out on a second
@@ -158,11 +160,6 @@ with a click, and the chat (pin a line, hide a line, clear it). The broadcast is
 it shows: click a piece on the frame and it opens in the widget editor with its own preview.
 Broadcast pieces can follow the car on screen, and every widget that shows places can show them
 at the line or in real time. 0.53.1 moves the running lap at the refresh rate you set, and 0.53.2 makes the OBS feed play back evenly: streaming at 60 frames a second? Set Frames a second to 60 under Browser sources in Clean Air, and the browser source's own FPS to 60.
-
-**0.52: a new settings window.** Everything grouped by where it goes: on your screens, on stream,
-on the radio, you, and setup. Every page opens with its status at a glance, widget pages show
-where each widget is used and give it a bigger live preview, and Check for updates is always one
-click away. 0.52.3 turns Le Mans Ultimate's wheel in the Telemetry widget with your real wheel.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/cleanairhq/cleanairhq/releases).

@@ -8,7 +8,7 @@ Switch on **OBS** in Clean Air and every widget gets its own address on your PC.
 **Browser Source**, paste the address and set the size shown next to it. The widget keeps its
 own settings, size and theme, and its background stays transparent. It's drawn only while OBS
 shows it and only when what it shows changes, up to 60 frames a second, and **2× sharpness**
-keeps text crisp on a 1440p or 4K stream. A widget doesn't have to be on your screen to be on
+keeps text crisp on a 1440p or 4K stream. Since 0.55 every source is drawn on its own thread, so a busy OBS never slows the overlay on your screen. A widget doesn't have to be on your screen to be on
 stream. The whole Pit Wall has its own address too, listed first under OBS & stream tools → OBS sources, with its
 background and every tile as you laid them out.
 
