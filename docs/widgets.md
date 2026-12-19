@@ -6,7 +6,7 @@ page in the app shows which sims it works in.
 
 [Back to the README](../README.md)
 
-- [Around you](#around-you): Relative, Standings, Spotter, Traffic
+- [Around you](#around-you): Relative, Standings, Spotter, Traffic, Slow car ahead, Safe to rejoin
 - [Your lap](#your-lap): Delta, Lap timing, Lap log, Splits, Inputs, Shift lights
 - [Race and car](#race-and-car): Fuel, Track map, Tyres, Pit helper, Session, Flags, Weather, Dash, G-force
 - [Car and rally stage](#car-and-rally-stage): Suspension, Car attitude, Wheelspin, Brake temps, Damage, Stage profile
@@ -50,6 +50,10 @@ Amber for one car, red for two-wide. Five styles, with the size, position, colou
 <img src="images/widgets/traffic.png" width="320" alt="Traffic">
 
 A faster class closing from behind, or a slower one you're about to catch.
+
+### Slow car ahead and Safe to rejoin
+
+Two small iRacing widgets, off until you pick them. **Slow car ahead** warns when a car up the road is stopped, crawling, spun or off track, with how far ahead it is in metres or seconds: amber, turning red inside 2 seconds. It uses the same check as the spotter's call. **Safe to rejoin** shows when you're off track or stopped and reads the gap to the nearest car coming from behind: WAIT, CAREFUL or CLEAR.
 
 ---
 
