@@ -1,0 +1,58 @@
+Clean Air™ terms of use
+
+Copyright © 2026 Timothy Wilson. All rights reserved.
+
+Clean Air is proprietary software. It is not open source. These terms apply to the Clean Air app, its installer, its
+updates, and everything that comes inside it: the code, the race engineer and spotter's voice lines, the track maps and
+corner data, the themes and looks, the artwork, the name and the logo.
+
+1. Free to use
+   You may download Clean Air from the official page and use it for free, for your own racing, streaming and league
+   broadcasts, on as many of your own PCs as you like.
+
+2. Sharing
+   Please share the official page, not the file: https://github.com/cleanairhq/cleanairhq/releases
+   You may not upload, mirror or re-host the download, the app or any part of it anywhere else. This keeps everyone on
+   a genuine, current copy, and makes any copy found elsewhere easy to spot and take down.
+
+3. No modifying
+   You may not change, patch, repackage or rebrand Clean Air, or share a changed copy. Your own settings, layouts,
+   profiles and themes made inside the app are yours to keep and share.
+
+4. No reverse engineering
+   You may not decompile, disassemble or reverse engineer Clean Air, or try to get at its source code, except where the
+   law where you live allows it and cannot be overridden by these terms.
+
+5. No forking or copying
+   You may not fork, copy or reuse Clean Air's code, in whole or in part, even if any of it is ever seen in public, and
+   you may not make any derivative work of Clean Air.
+
+6. No clones
+   You may not build a clone or look-alike of Clean Air: of its features, layouts, looks, voice lines, track maps,
+   corner data or any of its other data.
+
+7. No taking parts
+   You may not extract, copy or reuse the voice lines, track maps, corner data, artwork, themes or any other part of
+   Clean Air in another product or service, and you may not use any part of Clean Air to train or build another
+   product, tool or AI model.
+
+8. Name and logo
+   Clean Air™ and the Clean Air logo are trademarks of Timothy Wilson. You may use them to talk about Clean Air (for
+   example "made with Clean Air" on a stream), but not to name or promote another product, or in a way that suggests
+   Tim made or endorses something he didn't.
+
+9. Other people's work
+   Clean Air includes work by others under their own licences, listed in THIRD-PARTY-NOTICES.txt and on the app's About
+   page. Those licences still apply to those parts.
+
+10. No warranty
+   Clean Air is given as it is, free, without any warranty. Tim is not responsible for any loss or damage from using it,
+   as far as the law allows.
+
+11. Ending
+   If you break these terms, your right to use Clean Air ends, and you must delete your copies.
+
+12. Changes
+   These terms can change with a new version of Clean Air. The terms that come with the version you use apply to it.
+
+Questions: the Clean Air Discord, https://discord.gg/eCnqstVmHq

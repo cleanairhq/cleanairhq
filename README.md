@@ -150,11 +150,11 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.60: a profile is your whole setup.** Profiles now carry your broadcasts, Pit Walls, OBS options, voice, hotkeys, friends and VR settings along with your widgets, and your broadcast stays put when a profile switches until you confirm. **Slow car ahead** and **Safe to rejoin** get a Flag look: bigger, bolder, a solid block of colour. Replays follow the car on screen. And every widget and broadcast piece is now checked in every theme, so nothing is cut off.
+
 **0.59: Slow car ahead and Safe to rejoin.** Two small iRacing widgets, asked for on Discord and shipped the same day. **Slow car ahead** warns when a car up the road is stopped, crawling, spun or off track, with how far ahead it is, from the same check as the spotter's call. **Safe to rejoin** reads the gap to the car coming from behind when you're off track or stopped: WAIT, CAREFUL or CLEAR. Also fixed: brake temperatures in Le Mans Ultimate, rFactor 2 and Assetto Corsa Competizione, and the delta never measures against your out lap.
 
 **0.58: three more sims, oval mode and Virtual Energy.** Clean Air now reads RaceRoom, Automobilista 2 (with Project CARS 2) and rFactor 2, with setup cards for the two that need a setting or plugin. Oval mode for the spotter, a switch under Spotter in the Voice settings, calls inside and outside, how many lengths back a closing car is, and "still there" timed into and off each turn, for iRacing ovals. And a new **Energy** widget tracks Le Mans Ultimate's Virtual Energy: what's left, laps it lasts, use per lap and when to refill.
-
-**0.57: everything moves smoother.** Standings and Relative rows slide to their new places, broadcast pieces fade on and off air, and Pit Wall tiles stay put when one turns off, at up to 120 frames a second, only while something moves. A short note shows what changed the first time you open a new version, and the camera car dash reads a teammate's car correctly.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/cleanairhq/cleanairhq/releases).
@@ -182,6 +182,10 @@ That helps just as much.
 
 ## License
 
-Clean Air is free to use and to share. The app's source code isn't public. The track outlines
+Clean Air is free to use. It is proprietary software: share the
+[official download page](https://github.com/cleanairhq/cleanairhq/releases), not the file, and don't copy, modify or
+reuse any part of it. The full terms are in [LICENSE.txt](LICENSE.txt). Copyright © 2026 Timothy Wilson.
+
+The app's source code isn't public. The track outlines
 Clean Air builds from OpenStreetMap are published in [data/track-outlines](data/track-outlines)
 under the Open Database License.
