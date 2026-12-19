@@ -28,8 +28,9 @@ It's a one-person project: I build it on my own, and it grows with what I want i
 the best ideas from the people who race with it.
 
 - **Every widget free, nothing locked.** New ones arrive in early testing first. No paid tier, no account, no ads.
-- **Seven sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa Competizione, Assetto
-  Corsa EVO, Assetto Corsa, Assetto Corsa Rally and Wreckfest 2 are in early testing.
+- **Ten sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa Competizione, Assetto
+  Corsa EVO, Assetto Corsa, Assetto Corsa Rally, Wreckfest 2, RaceRoom, Automobilista 2 (with
+  Project CARS 2) and rFactor 2 are in early testing.
 - **More than overlays.** A race engineer and spotter on the radio, a Pit Wall for a second
   screen, every widget in OBS, and a TV-style broadcast with your chat and your camera.
 - **VR, very early.** Widgets in your headset through SteamVR or OpenXR. Pending beta test: expect problems.
@@ -149,11 +150,11 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.58: three more sims, oval mode and Virtual Energy.** Clean Air now reads RaceRoom, Automobilista 2 (with Project CARS 2) and rFactor 2, with setup cards for the two that need a setting or plugin. Oval mode for the spotter, a switch under Spotter in the Voice settings, calls inside and outside, how many lengths back a closing car is, and "still there" timed into and off each turn, for iRacing ovals. And a new **Energy** widget tracks Le Mans Ultimate's Virtual Energy: what's left, laps it lasts, use per lap and when to refill.
+
+**0.57: everything moves smoother.** Standings and Relative rows slide to their new places, broadcast pieces fade on and off air, and Pit Wall tiles stay put when one turns off, at up to 120 frames a second, only while something moves. A short note shows what changed the first time you open a new version, and the camera car dash reads a teammate's car correctly.
+
 **0.56: a smoother broadcast you can tune, and timing in Assetto Corsa Rally.** The broadcast window takes each new frame of the game as it arrives, up to 120 a second, so a 60 fps game no longer stutters on it, and Exposure, Contrast and Saturation sliders tune the game picture. In Assetto Corsa Rally, Splits, Delta and Lap Timing now work on every stage, and your best run on each stage is saved. The demo race stays off air after a session unless you turn it on. 0.56.1 gives the race engineer and spotter about 6,000 new lines, with many more versions of every call and nearly 3,000 more surnames, and adds an experimental Energy column to the Standings and Relative in Le Mans Ultimate. 0.56.2 welcomes new installs with a short note from me: what early access means, and where to send requests and bug reports.
-
-**0.55: OBS on its own thread, and fresh sessions in every game.** Clean Air now draws every OBS source and broadcast piece away from the app's screen work: a heavy OBS setup costs about a tenth of what it did, and the broadcast window stays smooth. In ACC, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally and Wreckfest 2, practice, qualifying and the race are now separate sessions, so laps, fuel history and the Odometer's trip start fresh at each one. Track maps save in the background, every Pit Wall waits with placeholders until you're on track, and the race engineer and spotter stays silent in Assetto Corsa Rally.
-
-**0.54: two new widgets from your requests, and Draws at.** The **Odometer** counts the miles you drive, on rolling number wheels, digital segments or the clean look, with a trip line, and carries on from the reading you had in another program. The **Pit plan** shows your next stop from the pit menu: fuel, tyres and pressures, the tank after, fast repair and tear-off. **Draws at** lets the Pit Wall and the broadcast window draw at 1440p, 1080p or 720p, for lighter PCs on big screens. And the spotter got sharper: slow means slow for that part of the track, no calls after your chequered, and your qualifying place once the times are in. 0.54.1 adds the **Clean Air Livery** theme, and Le Mans Ultimate now shows green on the Flag widget, reads your pit limiter and resets per-session widgets each session. 0.54.2 brings a brighter Clean Air blue across the app, the Clean Air themes and the icon. 0.54.3 adds the **whole field** to the Relative, a graphics card or processor choice for the broadcast window, and a steadier app under load. 0.54.4 keeps broadcast pieces inside the frame, so a Standings Strip on Largest shows whole cars.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/cleanairhq/cleanairhq/releases).
