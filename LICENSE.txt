@@ -42,8 +42,8 @@ corner data, the themes and looks, the artwork, the name and the logo.
    Tim made or endorses something he didn't.
 
 9. Other people's work
-   Clean Air includes work by others under their own licences, listed in THIRD-PARTY-NOTICES.txt and on the app's About
-   page. Those licences still apply to those parts.
+   Clean Air includes work by others under their own licences, listed in THIRD-PARTY-NOTICES.txt,
+   published with every release. Those licences still apply to those parts.
 
 10. No warranty
    Clean Air is given as it is, free, without any warranty. Tim is not responsible for any loss or damage from using it,

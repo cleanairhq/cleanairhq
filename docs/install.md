@@ -5,7 +5,7 @@
 Clean Air is in beta until 1.0. It updates itself, so fixes land as soon as they're out.
 
 1. **[Download the latest release](https://github.com/cleanairhq/cleanairhq/releases/latest)**:
-   `CleanAir-x.y.z.exe`. The `.zip` holds the same exe with the readme and licence notices.
+   `CleanAir-x.y.z.exe`.
 2. Double-click the exe. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
    Releases aren't code-signed. To check your download is the real one, run
    `Get-FileHash .\CleanAir-x.y.z.exe` in PowerShell and compare it with the `sha256` in
