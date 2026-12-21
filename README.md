@@ -23,11 +23,11 @@
 </p>
 
 I built Clean Air because no app had everything I wanted, the good widgets were often behind a
-subscription, and running several overlays cost frames. So it's one app, and all of it is free.
+subscription, and running several overlays cost frames. So it's one app, and Clean Air's core is free.
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **Every widget free, nothing locked.** New ones arrive in early testing first. No paid tier, no account, no ads.
+- **Free to race with.** Clean Air's core is free. New widgets arrive in early testing first. No account, no ads.
 - **Ten sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa Competizione, Assetto
   Corsa EVO, Assetto Corsa, Assetto Corsa Rally, Wreckfest 2, RaceRoom, Automobilista 2 (with
   Project CARS 2) and rFactor 2 are in early testing.
@@ -170,7 +170,7 @@ it's where new features get picked, and where you talk to me directly.
 ---
 ## Support Clean Air
 
-Clean Air is free and will stay that way. It's built by one person, in my own time: every widget,
+Clean Air's core is free and will stay that way. It's built by one person, in my own time: every widget,
 every release and every fix. If it helps your racing, a coffee on [Ko-fi](https://ko-fi.com/cleanairhq)
 pays for the time that goes into new widgets, new sims and keeping up with every sim.
 

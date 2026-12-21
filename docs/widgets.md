@@ -1,6 +1,6 @@
 # Every Clean Air widget
 
-Every Clean Air widget is free: the finished ones, and the new ones in early testing. Every widget can be moved,
+These widgets are part of Clean Air's free core: the finished ones, and the new ones in early testing. Every widget can be moved,
 resized, scaled from 65% to 200%, and given its own opacity and show/hide rules. Each widget's
 page in the app shows which sims it works in.
 

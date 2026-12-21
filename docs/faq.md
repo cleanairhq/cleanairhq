@@ -2,7 +2,7 @@
 
 [Back to the README](../README.md)
 
-**Is it really free?** Yes, and it will stay that way.
+**Is it really free?** Yes. Clean Air's core is free and will stay that way.
 
 **Which sims does it work with?** iRacing, Le Mans Ultimate, Assetto Corsa Competizione, Assetto
 Corsa EVO, Assetto Corsa, Assetto Corsa Rally and Wreckfest 2. Clean Air finds the one you're running
