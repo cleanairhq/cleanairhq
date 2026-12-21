@@ -150,11 +150,11 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.62: the Pit Wall fills any screen.** Every Pit Wall is flat now, the desk wall, the phone wall and every extra wall, and each one rearranges for the screen you give it: wide, tall, a phone or a small second screen, with every tile filling its space. Tall screens stack the Live Feed wall with the game picture at full width. Standings, Relative and the Lap log show the whole field when there's room, and the track map uses the whole tile. Also fixed: the Live Feed no longer freezes the app, and widget options stay inside the Settings window at every size.
+
 **0.61: a flat Pit Wall, and OBS output that fits your source.** The Pit Wall is flat now: tiles touch with thin lines between them, each one lays itself out for its shape and fills its space, and your theme brings the colours. Broadcast and Pit Wall sources rearrange for the size you set in OBS. 100% opacity is solid in every theme. The race engineer and spotter says where a yellow flag is, and Le Mans Ultimate gets Virtual Energy in Fuel, tyre layers and real damage percentages.
 
 **0.60: a profile is your whole setup.** Profiles now carry your broadcasts, Pit Walls, OBS options, voice, hotkeys, friends and VR settings along with your widgets, and your broadcast stays put when a profile switches until you confirm. **Slow car ahead** and **Safe to rejoin** get a Flag look: bigger, bolder, a solid block of colour. Replays follow the car on screen. And every widget and broadcast piece is now checked in every theme, so nothing is cut off.
-
-**0.59: Slow car ahead and Safe to rejoin.** Two small iRacing widgets, asked for on Discord and shipped the same day. **Slow car ahead** warns when a car up the road is stopped, crawling, spun or off track, with how far ahead it is, from the same check as the spotter's call. **Safe to rejoin** reads the gap to the car coming from behind when you're off track or stopped: WAIT, CAREFUL or CLEAR. Also fixed: brake temperatures in Le Mans Ultimate, rFactor 2 and Assetto Corsa Competizione, and the delta never measures against your out lap.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/cleanairhq/cleanairhq/releases).
