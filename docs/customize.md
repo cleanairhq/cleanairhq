@@ -57,6 +57,7 @@ profile is always the way you left it.
 <img src="images/app-save-bar.png" alt="The bar across the top of the app when there are unsaved changes: Save to Default, Save as new profile and Discard">
 
 - **Move things your way:** drag widgets on screen (Ctrl+Shift+E, or Edit on screen at the top of Overlays, Layout), or on the Layout tab with snapping.
+- **Resize from any side,** in early testing: in edit mode every corner and edge has a grip, and the opposite side stays where it is. Hold Shift to size the box and its text together, or Alt to size freely without snapping. The size shows while you drag, and the text stays sharp.
 - **Show only when you want:** pick in the top bar, then hide in the garage, replays or chosen sessions under Settings, General, or per widget on its Visibility tab.
 - **Hotkeys** for edit mode, hiding everything, and any single widget.
 - **Share** a profile or theme, or back up everything in one file.

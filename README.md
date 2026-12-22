@@ -58,7 +58,7 @@ always one click away: in the car, in a session, as soon as the game is open, or
 
 <img src="docs/images/widgets/standings.png" width="620" alt="Standings widget with GT3 and GT4 classes">
 
-Relative, standings, spotter, fuel, track map, delta, inputs, tyres and the rest, each moved,
+Relative, standings, spotter, fuel, track map, delta, inputs, tires and the rest, each moved,
 sized and themed the way you like, with only the columns you want.
 
 **[Every widget, with pictures and the sims each one works in →](docs/widgets.md)**
@@ -75,7 +75,7 @@ works offline.
 
 ## Pit Wall and Live Feed
 
-<img src="docs/images/pit-wall.png" alt="The Pit Wall on a 4K TV during qualifying at Road Atlanta: the live iRacing picture with standings, track map, weather, fuel, tyres and the lap log around it">
+<img src="docs/images/pit-wall.png" alt="The Pit Wall on a 4K TV during qualifying at Road Atlanta: the live iRacing picture with standings, track map, weather, fuel, tires and the lap log around it">
 
 A second screen with its own widgets around your game's live picture, for a TV, a spare monitor or
 a team screen. Ready-made layouts for each game, or build your own.
@@ -137,7 +137,9 @@ series or league.
 > beta testers yet. Expect problems: it may not work with your headset, may put widgets in the wrong
 > place and may cost frames. Try it in a test session, never in a race that matters.
 
-Your widgets inside your headset, through SteamVR or OpenXR.
+Your widgets inside your headset, through SteamVR or OpenXR. Each widget has its own spot and size in
+the headset, apart from your monitor layout. Press Ctrl+Shift+Z with the headset on to move and size
+the panels from your keyboard.
 
 **[Read this before you switch it on →](docs/vr.md)**
 
@@ -150,11 +152,11 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
-**0.62: the Pit Wall fills any screen.** Every Pit Wall is flat now, the desk wall, the phone wall and every extra wall, and each one rearranges for the screen you give it: wide, tall, a phone or a small second screen, with every tile filling its space. Tall screens stack the Live Feed wall with the game picture at full width. Standings, Relative and the Lap log show the whole field when there's room, and the track map uses the whole tile. Also fixed: the Live Feed no longer freezes the app, and widget options stay inside the Settings window at every size.
+**0.63: VR gets its own layout.** In early testing: each widget has its own spot and size in the headset, so moving one on your monitor leaves your VR layout alone, and you can place the panels with the headset on. Also in early testing: resize a widget from any side, damage shown on the car in Le Mans Ultimate and rFactor 2, tire temperatures as numbers, track cuts for every driver in Le Mans Ultimate, track grip and a forecast strip in Assetto Corsa Competizione, and more salty lines. Delta Trace, Splits, Faster Classes, Classification and Driver card are now choices inside other widgets, and the ones you use stay where you put them. The Pit Wall runs smoother in OBS at its plain address, and OBS sources left open keep going after Clean Air restarts. A damaged settings file no longer costs you your setup.
+
+**0.62: the Pit Wall fills any screen.** Every Pit Wall is flat now, the desk wall, the phone wall and every extra wall, and each one rearranges for the screen you give it: wide, tall, a phone or a small second screen, with every tile filling its space. Tall screens stack the Live Feed wall with the game picture at full width. Standings, Relative and the Lap log show the whole field when there's room, and the track map uses the whole tile. Also fixed: the Live Feed no longer freezes the app, and widget options stay inside the Settings window at every size. In 0.62.1, Standings and Relative keep their text inside their Pit Wall tiles, and the Inputs tile grows with its space.
 
 **0.61: a flat Pit Wall, and OBS output that fits your source.** The Pit Wall is flat now: tiles touch with thin lines between them, each one lays itself out for its shape and fills its space, and your theme brings the colours. Broadcast and Pit Wall sources rearrange for the size you set in OBS. 100% opacity is solid in every theme. The race engineer and spotter says where a yellow flag is, and Le Mans Ultimate gets Virtual Energy in Fuel, tyre layers and real damage percentages.
-
-**0.60: a profile is your whole setup.** Profiles now carry your broadcasts, Pit Walls, OBS options, voice, hotkeys, friends and VR settings along with your widgets, and your broadcast stays put when a profile switches until you confirm. **Slow car ahead** and **Safe to rejoin** get a Flag look: bigger, bolder, a solid block of colour. Replays follow the car on screen. And every widget and broadcast piece is now checked in every theme, so nothing is cut off.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/cleanairhq/cleanairhq/releases).

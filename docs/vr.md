@@ -19,8 +19,36 @@ The VR page puts your widgets inside your headset, two ways:
   and 12 games started after that. A game run as administrator won't load it. Check your game's
   and your league's anti-cheat rules before using it online.
 
-Pick which widgets go in the headset; they keep their monitor layout and look. Set the distance,
+Pick which widgets go in the headset; they keep their look. Set the distance,
 size, height, opacity, and whether they sit in the cockpit or move with your head.
+
+## Your VR layout
+
+**In early testing.** Each widget has its own spot and size in the headset, so moving one on your
+monitor leaves your VR layout alone. If you used VR in an
+earlier version, your panels start where they were.
+
+On the VR page, pick a widget and drag it to place it. Drag the corner of the panel you picked to
+size it, and the Size slider follows. Size goes from 20% to 400%.
+
+## Place your panels with the headset on
+
+**In early testing.** Press **Ctrl+Shift+Z** while your headset is showing the widgets.
+
+| Key | What it does |
+|---|---|
+| Arrow keys | Pick a panel |
+| W, A, S, D | Move it |
+| Q | Make it smaller |
+| E | Make it bigger |
+| Shift+Q | Bring it closer |
+| Shift+E | Push it further away |
+| Home | Put it back in its starting spot |
+| Esc | Close and save |
+
+It also closes and saves after 30 seconds without a key, and the keys go back to the sim. You can
+change every one of these keys on the Hotkeys page, and the VR page links there. To open it from
+your wheel, map a button to F13 to F24 in your wheel software and set that key.
 
 ---
 
