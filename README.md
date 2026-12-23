@@ -152,11 +152,11 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.64: a tidier Pit Wall.** Standings fills its tile when the session stands still, as in a paused game. Race events, Lap Log and Traffic fit their text to the tile, with no cut words. Freeze reports say more, so a freeze you send in is easier to track down. The terms of use now spell out personal and commercial use.
+
 **0.63: VR gets its own layout.** In early testing: each widget has its own spot and size in the headset, so moving one on your monitor leaves your VR layout alone, and you can place the panels with the headset on. Also in early testing: resize a widget from any side, damage shown on the car in Le Mans Ultimate and rFactor 2, tire temperatures as numbers, track cuts for every driver in Le Mans Ultimate, track grip and a forecast strip in Assetto Corsa Competizione, and more salty lines. Delta Trace, Splits, Faster Classes, Classification and Driver card are now choices inside other widgets, and the ones you use stay where you put them. The Pit Wall runs smoother in OBS at its plain address, and OBS sources left open keep going after Clean Air restarts. A damaged settings file no longer costs you your setup. In 0.63.1, the Pit Wall in OBS stays smooth with a Live Feed on it, and dragging the gap between two very small Pit Wall tiles no longer closes Clean Air.
 
 **0.62: the Pit Wall fills any screen.** Every Pit Wall is flat now, the desk wall, the phone wall and every extra wall, and each one rearranges for the screen you give it: wide, tall, a phone or a small second screen, with every tile filling its space. Tall screens stack the Live Feed wall with the game picture at full width. Standings, Relative and the Lap log show the whole field when there's room, and the track map uses the whole tile. Also fixed: the Live Feed no longer freezes the app, and widget options stay inside the Settings window at every size. In 0.62.1, Standings and Relative keep their text inside their Pit Wall tiles, and the Inputs tile grows with its space.
-
-**0.61: a flat Pit Wall, and OBS output that fits your source.** The Pit Wall is flat now: tiles touch with thin lines between them, each one lays itself out for its shape and fills its space, and your theme brings the colours. Broadcast and Pit Wall sources rearrange for the size you set in OBS. 100% opacity is solid in every theme. The race engineer and spotter says where a yellow flag is, and Le Mans Ultimate gets Virtual Energy in Fuel, tyre layers and real damage percentages.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/cleanairhq/cleanairhq/releases).
@@ -184,9 +184,7 @@ That helps just as much.
 
 ## License
 
-Clean Air is free to use. It is proprietary software: share the
-[official download page](https://github.com/cleanairhq/cleanairhq/releases), not the file, and don't copy, modify or
-reuse any part of it. The full terms are in [LICENSE.txt](LICENSE.txt). Copyright © 2026 Timothy Wilson.
+Clean Air is free for personal use: your own racing, your own streams, also when your channel earns money, and leagues that don't make a profit. Commercial use needs a commercial licence; until those are on sale, ask in the [Discord](https://discord.gg/eCnqstVmHq) to arrange one. It is proprietary software: share the [official download page](https://github.com/cleanairhq/cleanairhq/releases), not the file, and don't copy, modify or reuse any part of it. The full terms are in [LICENSE.txt](LICENSE.txt). Copyright © 2026 Timothy Wilson.
 
 The app's source code isn't public. The track outlines
 Clean Air builds from OpenStreetMap are published in [data/track-outlines](data/track-outlines)

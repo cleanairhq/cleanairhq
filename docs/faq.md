@@ -4,6 +4,8 @@
 
 **Is it really free?** Yes. Clean Air's core is free and will stay that way.
 
+**Can I use it for my channel, my league or my business?** Your own racing and your own streams are free, also when your channel earns money. Leagues that don't make a profit are free too. Paid broadcast production, sim centers, paid coaching, and events or leagues run for profit need a commercial licence. If someone is paid to produce a broadcast, the licence is theirs to get, never the drivers'. Until commercial licences are on sale, ask in the [Discord](https://discord.gg/eCnqstVmHq) to arrange one.
+
 **Which sims does it work with?** iRacing, Le Mans Ultimate, Assetto Corsa Competizione, Assetto
 Corsa EVO, Assetto Corsa, Assetto Corsa Rally, Wreckfest 2, RaceRoom, Automobilista 2 (with Project
 CARS 2) and rFactor 2. Clean Air finds the one you're running
