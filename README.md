@@ -27,10 +27,10 @@ subscription, and running several overlays cost frames. So it's one app, and Cle
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **Free to race with.** Clean Air's core is free. New widgets arrive in early testing first. No account, no ads.
-- **Ten sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa Competizione, Assetto
-  Corsa EVO, Assetto Corsa, Assetto Corsa Rally, Wreckfest 2, RaceRoom, Automobilista 2 (with
-  Project CARS 2) and rFactor 2 are in early testing.
+- **Free to race with.** Clean Air's core is free. New widgets arrive in early testing first.
+- **Ten sims.** iRacing and Le Mans Ultimate are fully supported. Assetto Corsa Competizione,
+  Assetto Corsa EVO, Assetto Corsa, Assetto Corsa Rally, Wreckfest 2, RaceRoom, Automobilista 2
+  (with Project CARS 2) and rFactor 2 are in early testing.
 - **More than overlays.** A race engineer and spotter on the radio, a Pit Wall for a second
   screen, every widget in OBS, and a TV-style broadcast with your chat and your camera.
 - **VR, very early.** Widgets in your headset through SteamVR or OpenXR. Pending beta test: expect problems.

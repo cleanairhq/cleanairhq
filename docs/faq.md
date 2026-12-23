@@ -7,7 +7,7 @@
 **Which sims does it work with?** iRacing, Le Mans Ultimate, Assetto Corsa Competizione, Assetto
 Corsa EVO, Assetto Corsa, Assetto Corsa Rally, Wreckfest 2, RaceRoom, Automobilista 2 (with Project
 CARS 2) and rFactor 2. Clean Air finds the one you're running
-by itself. iRacing has every widget; the rest are in early testing, and each widget's page says which sims it works in. The
+by itself. iRacing and Le Mans Ultimate are fully supported; the rest are in early testing, and each widget's page says which sims it works in. The
 [roadmap](../ROADMAP.md) says what's next.
 
 **How do I set up Assetto Corsa Competizione?** Your own car works straight away. For the other cars,
