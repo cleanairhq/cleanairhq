@@ -42,8 +42,8 @@ apps like this.
 **About & updates** page. The update check when the app starts, and an anonymous usage count. The
 count sends a random number made up for your install, the app's version and whether you're on
 track, when Clean Air opens and every 10 minutes while it's open, so I can see how many people use Clean Air and how many come back. It's sent whether update checks are on or off. The
-number is random: it isn't taken from your PC, your name or your sim account, and nothing about
-your sessions is sent. Clean Air sends basic, anonymous usage stats. Cloudflare, which receives the count, tells me which country it comes from;
+number is random: it isn't taken from your PC, your name or your sim account. Nothing personal is ever sent,
+only basic, anonymous usage stats. Cloudflare, which receives the count, tells me which country it comes from;
 your IP address isn't kept. Turn the count off and it stops straight away and forgets the number. If Clean Air crashes
 or freezes, it keeps a short report and asks you whether to send it, with your user name, PC name,
 folders and email taken out. Press **See what's sent** to read it first.
