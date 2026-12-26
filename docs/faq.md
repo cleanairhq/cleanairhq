@@ -38,15 +38,15 @@ you don't hear two.
 **Will it get me in trouble with my sim?** No. It only reads the telemetry each sim shares for
 apps like this.
 
-**Does it send anything online?** Two things, both completely optional: switch either off on the
-**About & updates** page. The update check when the app starts, and an anonymous usage count. The
-count sends a random number made up for your install, the app's version and whether you're on
-track, when Clean Air opens and every 10 minutes while it's open, so I can see how many people use Clean Air and how many come back. It's sent whether update checks are on or off. The
-number is random: it isn't taken from your PC, your name or your sim account. Nothing personal is ever sent,
-only basic, anonymous usage stats. Cloudflare, which receives the count, tells me which country it comes from;
-your IP address isn't kept. Turn the count off and it stops straight away and forgets the number. If Clean Air crashes
-or freezes, it keeps a short report and asks you whether to send it, with your user name, PC name,
-folders and email taken out. Press **See what's sent** to read it first.
+**Does it send anything online?** Yes, and all of it is optional. The **About & updates** page has one switch for the update check when the app starts, and one for the anonymous usage count. While the count is on, it sends:
+
+- **When Clean Air opens and every 10 minutes while it's open:** a random number made up for your install, the app's version and whether you're on track, so I can see how many people use Clean Air and how many come back. The number isn't taken from your PC, your name or your sim account. It also downloads a tiny file from my GitHub page, which counts downloads.
+- **Once a day, and again when it changes:** what's switched on in the app: which widgets, which of its built-in themes, the sims you drove that day, and whether you use things like the Pit Wall, OBS, VR and the race engineer and spotter, and how many profiles and extra walls you have.
+- **Each time iRacing measures your tires in the pits:** that one tire reading: the sim, car, track and layout, the tire compound, wet or dry, the track temperature, whether the tires went on for a race start, the minutes, laps and distance on them, how hard you cornered and braked, lock-ups and wheelspin, the wear before and after, our own estimate of it and the app's version. It carries no name and no number for you or your install. I use these readings to improve the tire wear estimate in later versions, and they're sent whether you show the estimate or not. Replays and other drivers' cars are never sent.
+
+Nothing personal is ever sent, only anonymous data. Cloudflare receives the count and the tire readings. It tells me which country the count comes from; your IP address isn't kept with either. The count is sent whether update checks are on or off. Turn it off and all three stop straight away, and it forgets the number.
+
+If Clean Air crashes or freezes, it keeps a short report and asks you whether to send it, with your user name, PC name, folders and email taken out. Press **See what's sent** to read it first.
 
 **My track map looks a bit off.** Drive one clean lap: Clean Air checks the built-in map against
 your line and switches to yours if they disagree. For an exact map, record a few laps with Alt+L.
