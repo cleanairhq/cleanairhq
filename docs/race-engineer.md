@@ -18,7 +18,7 @@ press Radio check. It stays silent in Assetto Corsa Rally, which has its own co-
   back in" when your run is done. In solo qualifying, nothing about other cars.
 - **Track guide:** on your first laps of practice and qualifying, each corner by name as you come
   up to it, with a tip. On 25 iRacing circuits, from Monza and Suzuka to Laguna Seca.
-- **The race:** every flag, laps to go, battles, who pitted, risky drivers close by, and a debrief
+- **The race:** your place as it changes, every flag, laps to go, battles, who pitted, risky drivers close by, and a debrief
   on the cool-down lap.
 - **Fuel, tyres and pits:** stops to the end, when the window opens, laps of fuel left, a tyre
   going off or running hot, damage by corner, where you rejoin, rain and a drying track.

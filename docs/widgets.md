@@ -74,7 +74,7 @@ Two small iRacing widgets, off until you pick them. **Slow car ahead** warns whe
 | <img src="images/widgets/delta.png" width="380" alt="Delta"> | **Delta**: live delta to your best, optimal or session-best lap, with sectors and gaps ahead and behind. |
 | <img src="images/widgets/deltatrace.png" width="380" alt="Delta trace"> | **Delta trace**: now in Delta Bar. Set **View** to **Trace across the lap** to see your delta drawn across the lap, green where you're ahead and red where you're behind, with your last lap behind it and the corners numbered. In early testing. |
 | <img src="images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, an FFB meter to catch clipping, and steering, with your own wheel if you add a picture of it (a PNG with a transparent background). |
-| <img src="images/options-shiftlights.png" width="380" alt="Shift lights"> | **Shift lights**: the car's own shift points or yours, in the shape and colours you like. |
+| <img src="images/options-shiftlights.png" width="380" alt="Shift lights"> | **Shift lights**: the car's own shift points or yours, in the shape and colours you like. In early testing: a shift beep at the car's own shift point in iRacing and RaceRoom, with its own volume and output, and it works with the widget switched off. |
 
 ### Lap timing, lap log and splits
 
