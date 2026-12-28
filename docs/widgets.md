@@ -12,7 +12,7 @@ page in the app shows which sims it works in.
   - Delta trace: now in Delta Bar
 - [Race and car](#race-and-car): Fuel, Track map, Tires, Pit helper, Session, Flags, Weather, Dash, G-force
 - [Car and rally stage](#car-and-rally-stage): Suspension, Car attitude, Wheelspin, Brake temps, Damage, Stage profile
-- [In early testing](#in-early-testing): Radar, Standings strip, Lap time spread, Race events, Lap Map
+- [In early testing](#in-early-testing): Radar, Handbrake, Standings strip, Lap time spread, Race events, Lap Map
   - Faster classes: now in Traffic
   - Delta trace: now in Delta Bar
 - [For your broadcast](#for-your-broadcast), in early testing: Timing Tower, On Camera, Battle Box, Race Ticker, Race info, Starting grid, Results, Pit lane, Head to head, Camera car dash, Stream chat, Radio, Webcam
@@ -73,7 +73,7 @@ Two small iRacing widgets, off until you pick them. **Slow car ahead** warns whe
 |---|---|
 | <img src="images/widgets/delta.png" width="380" alt="Delta"> | **Delta**: live delta to your best, optimal or session-best lap, with sectors and gaps ahead and behind. |
 | <img src="images/widgets/deltatrace.png" width="380" alt="Delta trace"> | **Delta trace**: now in Delta Bar. Set **View** to **Trace across the lap** to see your delta drawn across the lap, green where you're ahead and red where you're behind, with your last lap behind it and the corners numbered. In early testing. |
-| <img src="images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, an FFB meter to catch clipping, and steering, with your own wheel if you add a picture of it (a PNG with a transparent background). |
+| <img src="images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, an FFB meter to catch clipping, and steering, with your own wheel if you add a picture of it (a PNG with a transparent background). In early testing: a handbrake bar, off until you tick it. iRacing, Automobilista 2, Assetto Corsa EVO and Wreckfest 2. |
 | <img src="images/options-shiftlights.png" width="380" alt="Shift lights"> | **Shift lights**: the car's own shift points or yours, in the shape and colours you like. In early testing: a shift beep at the car's own shift point in iRacing and RaceRoom, with its own volume and output, and it works with the widget switched off. |
 
 ### Lap timing, lap log and splits
@@ -111,7 +111,7 @@ from your own telemetry. In Le Mans Ultimate the map comes from the game itself.
 | <img src="images/widgets/pitplan.png" width="320" alt="Pit plan"> | **Pit plan**: your next stop at a glance, from the pit menu: the fuel going in, the tyres being changed with their pressures, the tank after the stop, the compound, fast repair and tear-off. iRacing and Assetto Corsa Competizione. |
 | <img src="images/widgets/odometer.png" width="320" alt="Odometer"> | **Odometer**: the miles or kilometres you've driven, on rolling number wheels, digital segments or the clean look, with a trip line for this event. Set your reading from another program and it counts on from there, saving as you drive. |
 | <img src="images/widgets/session.png" width="320" alt="Session"> | **Session**: time left, your place, incidents and SoF in one strip. |
-| | **Flags**: the flag that's out right now, big and clear, or as a trackside LED panel. |
+| | **Flags**: the flag that's out right now, big and clear, or as a trackside LED panel. In early testing: set **Shows** to **Only while a flag is out** and the box comes up with a flag and goes again after it. |
 | | **Weather**: air and track temperature, rain and wind. In Assetto Corsa Competizione, tick **Track grip** to see the game's own word for the grip, and **Forecast strip** for the rain now, in 10 minutes and in 30 minutes, both in early testing. |
 | | **Dash**: a compact dash of the numbers you pick. |
 | | **G-force**: cornering and braking force, with a short trail. |
@@ -127,10 +127,10 @@ only some sims share.
 |---|---|
 | | **Suspension**: travel at each corner, and air time over jumps. |
 | | **Car attitude**: pitch and roll, drawn as the car from the side and from behind. |
-| | **Wheelspin**: spin and lock-ups at each wheel. Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa Rally. |
-| | **Brake temps**: each corner's brake temperature, from cold to fading. Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa Rally. |
+| | **Wheelspin**: spin and lock-ups at each wheel. Le Mans Ultimate, Assetto Corsa EVO, Assetto Corsa Rally and DiRT Rally 2.0. |
+| | **Brake temps**: each corner's brake temperature, from cold to fading. Le Mans Ultimate, Assetto Corsa EVO, Assetto Corsa Rally and DiRT Rally 2.0. |
 | | **Damage**: body and suspension damage, part by part. Le Mans Ultimate, Assetto Corsa EVO, Wreckfest 2 and rFactor 2. In Le Mans Ultimate and rFactor 2 it draws the car from above and colors each part of the body by how badly it is hit, in early testing. |
-| | **Stage profile**: the rally stage's climbs and drops, with you on it and the climb left. Assetto Corsa Rally. |
+| | **Stage profile**: the rally stage's climbs and drops, with you on it and the climb left. Assetto Corsa Rally and DiRT Rally 2.0. |
 
 ---
 
@@ -142,6 +142,7 @@ New widgets, tried out in real races before they lose the *early testing* badge.
 |---|---|
 | <img src="images/widgets/radar.png" width="380" alt="Radar"> | **Radar**: the cars around you from above, the ones alongside marked. The Spotter also gets blind-spot bars that fill as a car comes alongside. iRacing, Le Mans Ultimate and Wreckfest 2. |
 | <img src="images/widgets/closing.png" width="380" alt="Faster classes"> | **Faster classes**: now in Traffic. Set **Behind shows** to **When they reach you**. iRacing and Le Mans Ultimate. |
+| | **Handbrake**: a light that comes on with your handbrake, like the brake light on a dash, in red or amber, with the amount in % if you want it. iRacing, Automobilista 2, Assetto Corsa EVO and Wreckfest 2. |
 | <img src="images/widgets/ticker.png" width="380" alt="Standings strip"> | **Standings strip**: the standings in one line across your screen, around you or the whole field, for streams and ultrawide screens. |
 | | **Delta trace**: now in Delta Bar. Set **View** to **Trace across the lap**. |
 | <img src="images/widgets/spread.png" width="380" alt="Lap time spread"> | **Lap time spread**: your class laid out by lap time, with you, your friends and the fastest marked, and your gap to P1 pace. iRacing and Le Mans Ultimate. |
@@ -172,7 +173,7 @@ All in early testing.
 | <img src="images/widgets/bc-dash.png" width="300" alt="Camera car dash"> | **Camera car dash**: the camera car's pedals, gear, speed and revs. |
 | <img src="images/widgets/bc-chat.png" width="380" alt="Stream chat"> | **Stream chat**: your Twitch chat, your YouTube live chat, or both mixed. Mods, members and Super Chats stand out. Twitch needs only your channel name; YouTube uses your own free API key, and the Chat tab under OBS & stream tools shows you how to get one. |
 | <img src="images/widgets/bc-radio.png" width="300" alt="Radio"> | **Radio**: a lower third with the driver who's talking, in their team colour. |
-| <img src="images/widgets/bc-flag.png" width="380" alt="Flag banner"> | **Flag banner**: a banner in the flag's colour for a few seconds when it changes: full-course caution with its number and the laps to go, green, white and chequered. |
+| <img src="images/widgets/bc-flag.png" width="380" alt="Flag banner"> | **Flag banner**: a broadcast piece; for your own screen, use **Flags**. A banner in the flag's colour for a few seconds when it changes: full-course caution with its number and the laps to go, green, white and chequered. |
 | <img src="images/widgets/bc-cautions.png" width="120" alt="Caution counter"> | **Caution counter**: the race's caution count, lit while one is out. Set it right from a Stream Deck if you join late. |
 | <img src="images/widgets/bc-restart.png" width="380" alt="Restart lineup"> | **Restart lineup**: under a caution, the field two by two in the order iRacing lines it up behind the pace car. |
 | <img src="images/widgets/bc-podium.png" width="380" alt="Podium"> | **Podium**: the top three on a podium when the results are in, with their pictures, the gaps and the fastest lap. |

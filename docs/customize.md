@@ -25,6 +25,13 @@ stream and on the radio), each with its switch, what it's doing right now and a 
   Settings has General, Performance, Tools and About & updates. Coming back opens the tab you were on.
 - Every page has its main action and its on/off switch at the top right.
 
+## Units
+
+In early testing: pick **Metric** or **Imperial** once, under **Settings → General → Units**. Every widget with a
+temperature, speed, distance, pressure or fuel follows it, over the game, on the Pit Wall, on your phone and in OBS.
+Speed and distance, tire pressure and fuel can each differ, for mph with °C or bar with miles, and any widget can have
+its own unit on its page.
+
 ## Themes, columns and profiles
 
 **Themes**, each with its own colours, fonts and panel style, and all of it adjustable.
@@ -37,6 +44,9 @@ The **Clean Air Livery** is Clean Air's own: a brand-blue band that fades round 
 <img src="images/theme-livery.png" alt="Four widgets in the Clean Air Livery theme">
 
 <img src="images/themes.png" alt="The same relative in the theme presets">
+
+**Your own lap colors,** in early testing: pick a color each for the fastest lap, personal best, lap times and the lap
+counter, on the Themes page. They show everywhere your widgets do, and stay when you change theme.
 
 **Pick your columns**, from four to fourteen.
 

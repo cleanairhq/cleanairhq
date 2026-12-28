@@ -28,14 +28,14 @@ It's a one-person project: I build it on my own, and it grows with what I want i
 the best ideas from the people who race with it.
 
 - **Free to race with.** Clean Air's core is free. New widgets arrive in early testing first.
-- **Ten sims.** iRacing and Le Mans Ultimate are fully supported. Assetto Corsa Competizione,
-  Assetto Corsa EVO, Assetto Corsa, Assetto Corsa Rally, Wreckfest 2, RaceRoom, Automobilista 2
-  (with Project CARS 2) and rFactor 2 are in early testing.
+- **Your sims.** iRacing and Le Mans Ultimate are fully supported. Assetto Corsa Competizione,
+  Assetto Corsa EVO, Assetto Corsa, Assetto Corsa Rally, DiRT Rally 2.0, Wreckfest 2, RaceRoom,
+  Automobilista 2 (with Project CARS 2) and rFactor 2 are in early testing.
 - **More than overlays.** A race engineer and spotter on the radio, a Pit Wall for a second
   screen, every widget in OBS, and a TV-style broadcast with your chat and your camera.
 - **VR, very early.** Widgets in your headset through SteamVR or OpenXR. Pending beta test: expect problems.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
-- **Read-only, except where you click.** It reads your sim's telemetry and never writes to your game files or your hardware. It sends a game two things: Assetto Corsa Competizione a message to register as a listener on its broadcasting connection (and to sign off when Clean Air closes), and iRacing camera and replay commands, only when you click a button in the Director.
+- **Read-only, except where you click.** It reads your sim's telemetry and never writes to your hardware. It changes a game's settings file in one place only: the setup buttons for DiRT Rally 2.0 and Wreckfest 2, which switch on the game's telemetry when you click, save a dated copy first and have an Undo. It sends a game two things: Assetto Corsa Competizione a message to register as a listener on its broadcasting connection (and to sign off when Clean Air closes), and iRacing camera and replay commands, only when you click a button in the Director.
 
 
 **[Download the latest release](https://github.com/cleanairhq/cleanairhq/releases/latest)**, run it and click **Install**: no admin rights, and it updates itself.
@@ -125,10 +125,10 @@ iRating and Safety Rating over time.
 
 <img src="docs/images/themes.png" alt="The same relative in the theme presets">
 
-Themes from glass to broadcast, your own brand on every widget, and profiles that switch by themselves for your car,
-series or league.
+Themes from glass to broadcast, your own brand on every widget, your own colors for lap times, metric or
+imperial for the whole app, and profiles that switch by themselves for your car, series or league.
 
-**[Themes, profiles, layouts and hotkeys →](docs/customize.md)**
+**[Themes, units, profiles, layouts and hotkeys →](docs/customize.md)**
 
 ## VR (very early)
 
@@ -152,13 +152,13 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 
 ## What's new
 
+**0.66: your units, your lap colors, and DiRT Rally 2.0.** In early testing: set metric or imperial once on the General page and every widget follows, over the game, on the Pit Wall, on your phone and in OBS, with a choice of its own on any widget. Pick your own colors for the fastest lap, personal best, lap times and the lap counter. Clean Air reads DiRT Rally 2.0, and one click sets up its telemetry; Wreckfest 2 gets the same button. A Handbrake widget lights up like the brake light on your dash, with a handbrake bar for Telemetry. Flags is one widget now: it stays on screen, or shows only while a flag is out. Your race engineer and spotter drops the racing chatter under caution, and picks it up again at the green. Fixed: OBS, broadcast and VR pictures catch up again after a full PC held them back, sector boxes mark the sector you're in, and Lap Log keeps two laps with the same time.
+
 **0.65: a black box, a braking cue and wheel buttons.** In early testing: the black box puts several widgets in one box, and you turn its pages with a key or a button on your wheel. Any shortcut in Clean Air can be a wheel or button box button. The Braking Cue counts three beats down to the braking point of your own best lap. In iRacing, a tire wear estimate fills the gap between pit stops, your race engineer and spotter counts you down to your pit stall, and the Track Map marks cars with a meatball. Turn the Track Map to the angle you like, search your widgets by name, and get widgets in the right place in Pimax recordings. Tire estimates may be against your league's or series' rules for online racing. Check before you use them. Use at your own risk. Fixed: the clutch reads the right way round in iRacing, and very large text fits better. In 0.65.1, in early testing: your race engineer and spotter calls your place when it changes, not at the line, and a shift beep sounds at the car's own shift point in iRacing and RaceRoom. Large text is back above 130%, Standings shows its last row whole, and passes under a full-course caution no longer count.
 
 **Tire readings to improve the estimate.** The anonymous usage count now also sends the tire wear iRacing measures in the pits, with the car, track and conditions, so I can improve the tire wear estimate in later versions. No names or ids. Turn the count off on the About & updates page and this stops too.
 
 **0.64: a tidier Pit Wall.** Standings fills its tile when the session stands still, as in a paused game. Race events, Lap Log and Traffic fit their text to the tile, with no cut words. Freeze reports say more, so a freeze you send in is easier to track down. The terms of use now spell out personal and commercial use.
-
-**0.63: VR gets its own layout.** In early testing: each widget has its own spot and size in the headset, so moving one on your monitor leaves your VR layout alone, and you can place the panels with the headset on. Also in early testing: resize a widget from any side, damage shown on the car in Le Mans Ultimate and rFactor 2, tire temperatures as numbers, track cuts for every driver in Le Mans Ultimate, track grip and a forecast strip in Assetto Corsa Competizione, and more salty lines. Delta Trace, Splits, Faster Classes, Classification and Driver card are now choices inside other widgets, and the ones you use stay where you put them. The Pit Wall runs smoother in OBS at its plain address, and OBS sources left open keep going after Clean Air restarts. A damaged settings file no longer costs you your setup. In 0.63.1, the Pit Wall in OBS stays smooth with a Live Feed on it, and dragging the gap between two very small Pit Wall tiles no longer closes Clean Air.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/cleanairhq/cleanairhq/releases).
@@ -167,7 +167,7 @@ Every release, and what changed in each, is on the
 
 ## Questions
 
-**[FAQ →](docs/faq.md)**: which sims, ACC and Wreckfest 2 setup, OBS, running alongside SimHub, what it
+**[FAQ →](docs/faq.md)**: which sims, ACC, DiRT Rally 2.0 and Wreckfest 2 setup, OBS, running alongside SimHub, what it
 sends online, and more. Questions or ideas? **[Join the Discord](https://discord.gg/eCnqstVmHq)**:
 it's where new features get picked, and where you talk to me directly.
 
