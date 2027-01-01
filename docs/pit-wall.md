@@ -16,6 +16,11 @@ group, and any widget with a rule of its own. Put the game up as soon as it's op
 once you're in the car, and the standings only in races. The Pit Wall is up while anything on it
 is, and a widget that's down keeps its place.
 
+### On a tablet or phone
+
+In early testing. Under **Pit Wall → Screen → On a tablet or phone**, switch it on and scan the code. Your Pit Wall opens in the
+tablet's browser, laid out for its screen. It's for looking at only, works on your own home network, and is off until you turn it on.
+
 ### Ready-made layouts for your game
 
 Pick your game at the top of the Ready-made card and you see the layouts made for it, built only from widgets that game sends data for. Every game has a Live Feed layout with its picture big in the middle. iRacing and Le Mans Ultimate get Race engineer, Strategy, Around me and Stream; Assetto Corsa EVO gets Hot lap and the car; Assetto Corsa Rally gets the stage; Wreckfest 2 gets the race, the pack around you and the damage.

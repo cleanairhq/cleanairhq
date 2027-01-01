@@ -27,7 +27,7 @@ stream and on the radio), each with its switch, what it's doing right now and a 
 
 ## Units
 
-In early testing: pick **Metric** or **Imperial** once, under **Settings → General → Units**. Every widget with a
+In early testing: pick **Metric** or **Imperial** once, under **Setup → General → Units**. Every widget with a
 temperature, speed, distance, pressure or fuel follows it, over the game, on the Pit Wall, on your phone and in OBS.
 Speed and distance, tire pressure and fuel can each differ, for mph with °C or bar with miles, and any widget can have
 its own unit on its page.

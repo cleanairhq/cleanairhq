@@ -7,28 +7,31 @@
 **Can I use it for my channel, my league or my business?** Your own racing and your own streams are free, also when your channel earns money. Leagues that don't make a profit are free too. Paid broadcast production, sim centers, paid coaching, and events or leagues run for profit need a commercial licence. If someone is paid to produce a broadcast, the licence is theirs to get, never the drivers'. Until commercial licences are on sale, ask in the [Discord](https://discord.gg/eCnqstVmHq) to arrange one.
 
 **Which sims does it work with?** iRacing, Le Mans Ultimate, Assetto Corsa Competizione, Assetto
-Corsa EVO, Assetto Corsa, Assetto Corsa Rally, DiRT Rally 2.0, Wreckfest 2, RaceRoom, Automobilista 2
+Corsa EVO, Assetto Corsa, Assetto Corsa Rally, DiRT Rally 2.0, F1 25, Wreckfest 2, RaceRoom, Automobilista 2
 (with Project CARS 2) and rFactor 2. Clean Air finds the one you're running
 by itself. iRacing and Le Mans Ultimate are fully supported; the rest are in early testing, and each widget's page says which sims it works in. The
 [roadmap](../ROADMAP.md) says what's next.
 
 **How do I set up Assetto Corsa Competizione?** Your own car works straight away. For the other cars,
-go to **Settings → General → Assetto Corsa Competizione setup** in Clean Air: four short steps switch on ACC's
+go to **Setup → General → Assetto Corsa Competizione setup** in Clean Air: four short steps switch on ACC's
 broadcasting connection once, a button opens the right folder, and the card tells you when Clean Air
 is connected. Clean Air connects as a listener only and never changes anything in the game.
 
+**How do I set up F1 25?** Switch on UDP telemetry in the game. The steps are in Clean Air under
+**Setup → General**, on the F1 25 card.
+
 **How do I set up DiRT Rally 2.0?** Start the game once and quit, so it makes its settings file. Then go to
-**Settings → General → DiRT Rally 2.0 setup** in Clean Air and click **Switch on telemetry**. The card says what
+**Setup → General → DiRT Rally 2.0 setup** in Clean Air and click **Switch on telemetry**. The card says what
 it changes, saves a dated copy of the file first, and has an Undo. Start a stage and it tells you when telemetry
 is coming in. If SimHub or another app already gets the game's telemetry, its line stays as it is, and the card shows how to
 have that app pass the data on. You can also do it by hand: the steps are on the same card.
 
 **How do I set up Wreckfest 2?** Drive one event and quit, so the game makes its settings file. Then go to
-**Settings → General → Wreckfest 2 setup** in Clean Air and click **Switch on telemetry**. It adds Clean Air's
+**Setup → General → Wreckfest 2 setup** in Clean Air and click **Switch on telemetry**. It adds Clean Air's
 entry to the game's telemetry file, saves a dated copy first, and has an Undo. The steps by hand are on the same
 card. SimHub and other apps keep working alongside it.
 
-**Can I see Fahrenheit, mph, psi or gallons?** Yes. Pick **Metric** or **Imperial** under **Settings → General →
+**Can I see Fahrenheit, mph, psi or gallons?** Yes. Pick **Metric** or **Imperial** under **Setup → General →
 Units** and every widget follows. Speed and distance, tire pressure and fuel can each be set apart, and a widget can have a
 unit of its own on its page.
 
@@ -62,7 +65,7 @@ If Clean Air crashes or freezes, it keeps a short report and asks you whether to
 **My track map looks a bit off.** Drive one clean lap: Clean Air checks the built-in map against
 your line and switches to yours if they disagree. For an exact map, record a few laps with Alt+L.
 
-**Bug or idea?** Use **Report a problem** under Settings, About & updates,
+**Bug or idea?** Use **Report a problem** under Setup, About & updates,
 [open an issue](https://github.com/cleanairhq/cleanairhq/issues) or tell me on Discord, and I'll
 fix it. The log in `%APPDATA%\CleanAir\logs` helps a lot.
 

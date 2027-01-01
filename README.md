@@ -29,7 +29,7 @@ the best ideas from the people who race with it.
 
 - **Free to race with.** Clean Air's core is free. New widgets arrive in early testing first.
 - **Your sims.** iRacing and Le Mans Ultimate are fully supported. Assetto Corsa Competizione,
-  Assetto Corsa EVO, Assetto Corsa, Assetto Corsa Rally, DiRT Rally 2.0, Wreckfest 2, RaceRoom,
+  Assetto Corsa EVO, Assetto Corsa, Assetto Corsa Rally, DiRT Rally 2.0, F1 25, Wreckfest 2, RaceRoom,
   Automobilista 2 (with Project CARS 2) and rFactor 2 are in early testing.
 - **More than overlays.** A race engineer and spotter on the radio, a Pit Wall for a second
   screen, every widget in OBS, and a TV-style broadcast with your chat and your camera.
@@ -48,8 +48,8 @@ Run your sim in borderless or windowed mode. **[Install, updates and checking yo
 <img src="docs/images/app-home.png" width="620" alt="Clean Air's Home page: Overlays, Pit Wall and VR on your screens, Broadcast and OBS & stream tools on stream, and Voice on the radio, each with what it's doing now and a way in, under the Overlays show bar">
 
 Clean Air opens on Home: everything it puts out, grouped by where it goes (on your screens, on
-stream and on the radio), each with its switch, what it's doing right now and a way in. The menu
-down the side follows the same groups. **Overlays show** sits across the top of every page, so when your widgets come up is
+stream and on the radio), each with its switch, what it's doing right now and a way in. The main
+areas run across the top, and the pages of each are in a list on the left. **Overlays show** sits across the top of every page, so when your widgets come up is
 always one click away: in the car, in a session, as soon as the game is open, or always.
 
 **[Getting around the app →](docs/customize.md#getting-around)**
@@ -151,6 +151,12 @@ Under 1% of your CPU with every widget on, measured on a Ryzen 7 9800X3D.
 ---
 
 ## What's new
+
+**0.69: a color for a single piece.** In early testing: pick one piece of a widget, such as one number in Session Info or on a dashboard, and give it a color of its own. Resize a broadcast piece from any edge or corner, and hold Shift to size its text with it. Delta can compare with your personal best as well as the session best, and says which one it shows. Fixed: Delta outside iRacing compares with the lap you picked, the Live Feed comes back by itself after a stall, and saving a freeze report holds the app up for much less time.
+
+**0.68: a new look for the app.** Home shows your screen, broadcast and Pit Wall in pictures, Layout shows your real widgets where you put them, and you can search widgets by name or by what they show. In early testing: your Pit Wall on a tablet or phone on your home network, data blocks that put one reading in a box of its own, and your team's name and logo on your screen, broadcast and Pit Wall. Fixed: a Pit Wall with Session Info, and Standings and Relative with a full last row, no longer slow every overlay down.
+
+**0.67: F1 25.** In early testing: Clean Air reads F1 25's own telemetry, the Braking Cue can use your best pass through each corner, and the Odometer keeps a total for each car. Fixed: a widget changing size no longer costs frames in OpenXR headsets.
 
 **0.66: your units, your lap colors, and DiRT Rally 2.0.** In early testing: set metric or imperial once on the General page and every widget follows, over the game, on the Pit Wall, on your phone and in OBS, with a choice of its own on any widget. Pick your own colors for the fastest lap, personal best, lap times and the lap counter. Clean Air reads DiRT Rally 2.0, and one click sets up its telemetry; Wreckfest 2 gets the same button. A Handbrake widget lights up like the brake light on your dash, with a handbrake bar for Telemetry. Flags is one widget now: it stays on screen, or shows only while a flag is out. Your race engineer and spotter drops the racing chatter under caution, and picks it up again at the green. Fixed: OBS, broadcast and VR pictures catch up again after a full PC held them back, sector boxes mark the sector you're in, and Lap Log keeps two laps with the same time.
 

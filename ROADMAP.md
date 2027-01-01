@@ -17,9 +17,7 @@ support buys the time to build it sooner.
   finished.
 - **Code signing**, so Windows stops warning when you install.
 
-**Controls and streaming**
-- **Your wheel and button box as controls.** Show, hide and switch profiles from a wheel button,
-  no keyboard needed.
+**Streaming**
 - **A Stream Deck plugin.** Keys that show what's on and what's off, and a key for each profile.
 
 ## Later
@@ -31,7 +29,6 @@ support buys the time to build it sooner.
 - **Fuel that remembers.** Your use per lap for each car and track, so the plan is right from lap
   one, and a warning on the grid when the tank won't make it.
 - **Endurance tools.** A stint and fuel planner before the race, and driver swaps.
-- **The Pit Wall on your home network.** Open it on a tablet or a teammate's PC.
 
 **Coaching**
 - **Compare your laps.** Your line, inputs and speed against your best lap, corner by corner.
